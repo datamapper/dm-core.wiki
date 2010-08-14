@@ -81,3 +81,8 @@ table{border:1px solid black}.
 | "dm-json-search":http://github.com/myobie/dm-json-search | >= 0.10.1 | Search your models with a json serialization of a query. Great for complex search forms and saving searches in the db. |
 | "dm-is-friendly":http://github.com/kabari/dm-is-friendly | >= 0.9.11 | Self-referential friendship helper |
 | "dm-money":http://github.com/shanna/dm-money | >= 0.10.0 | "BigMoney":http://github.com/shanna/big_money backed properties. |
+
+h2. Compatible libraries
+
+|_. name |_. compatible versions |_. description |
+|"will_paginate":http://github.com/mislav/will_paginate/tree/agnostic | >=3.0.pre | pagination |
