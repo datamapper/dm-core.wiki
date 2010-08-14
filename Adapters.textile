@@ -41,7 +41,7 @@ table{border:1px solid black}.
 |"dm-persevere-adapter":http://github.com/irjudson/dm-persevere-adapter/          | unknown | Datamapper adapter for persevere datastore.   |
 |"dm-jdbc-adapter":http://github.com/bernerdschaefer/dm-jdbc-adapter/             | unknown | JDBC Adapter for DM   |
 |"dm-isbndb-adapter":http://github.com/senny/dm-isbndb-adapter/                   | unknown | A DataMapper adapter for isbndb   |
-|"dm-gdata-adapter":http://github.com/solnic/dm-gdata-adapters/                   | unknown | A set of DataMapper adapters for Google Data API   |
+|"dm-gdata-adapters":http://github.com/solnic/dm-gdata-adapters/                   | >=0.10.0 | A set of DataMapper adapters for Google Data API   |
 |"dm-tokyo-cabinet-adapter":http://github.com/deepfryed/dm-tokyo-cabinet-adapter/ | unknown | DataMapper Tokyo Cabinet TDB (table store) Adapter.  edit    |
 |"dm-ldap-adapter":http://github.com/irjudson/dm-ldap-adapter/                    | unknown | New style LDAP Adapter for Datamapper   |
 |"dm-salesforce":http://github.com/halorgium/dm-salesforce/                       | unknown | New style LDAP Adapter for Datamapper   |
