@@ -15,9 +15,18 @@ h3. Identity Map
 
 h3. RDBMS Decoupling
 
-* Move DO adapters into dm-more as dm-mysql-adapter, dm-postgres-adapter and dm-sqlite3-adapter
+* Move DO adapters into dm-more as:
+** dm-mysql-adapter
+** dm-postgres-adapter
+** dm-sqlite3-adapter
+** dm-oracle-adapter
+** dm-sqlserver-adapter
 * Move lib/dm-core/migrations.rb into dm-migrations
 * Move lib/dm-core/transaction.rb into dm-transaction
+* Add adapters for JRuby drivers
+** dm-h2-adapter
+** dm-derby-adapter
+** dm-hsql-adapter
 
 h3. Property
 
