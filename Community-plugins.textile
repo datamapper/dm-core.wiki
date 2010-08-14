@@ -3,7 +3,7 @@ h2. Sample applications using datamapper
 table{border:1px solid black}.
 |_. name |_. description |
 |"merb-skeleton":http://github.com/dkubb/merb-skeleton/                | A starter Merb app with common defaults      |
-|"dm-datamapper-on-rails":http://github.com/dkubb/datamapper-on-rails/ | Sample app showing DataMapper working with Rails   |
+|"datamapper-on-rails":http://github.com/dkubb/datamapper-on-rails/ | Sample app showing DataMapper working with Rails   |
 
 h2. Plugins
 
