@@ -74,3 +74,4 @@ table{border:1px solid black}.
 |"dm-is-published":http://github.com/kematzy/dm-is-published/               | >=0.10.0 (next) | DM plugin that provides an easy way to add different states to your models. [ live, draft, held ]     |
 |"dm-is-select":http://github.com/kematzy/dm-is-select/                     | >=0.10.0 (next) | DM plugin that makes getting the &lt;select&gt; options from a Model easier     |
 |"dm-is-self_referential":http://github.com/snusnu/dm-is-self_referential/  | >=0.10.0 | Allows declarative specification of self referential m:m relationships     |
+|"dm-trimmer":http://github.com/harukizaemon/dm-trimmer/  | >=0.1.0 | Removes leading and trailing blanks from property values. |
