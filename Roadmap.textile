@@ -68,7 +68,7 @@ Example Code:
     property :id,      Serial
     property :name,    String
 
-   has 1, :address, Address
+    has 1, :address, Address
   end
 </code>
 </pre>
