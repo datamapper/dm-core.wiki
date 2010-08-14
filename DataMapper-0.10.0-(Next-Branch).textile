@@ -8,7 +8,7 @@ Note: It is acceptable, and almost certainly probable, that the spec suite will 
 
 h1. Guidelines
  
-Must Read: "Spec Writing Guide": https://gist.github.com/ed6f642eae5d022fc2ec
+Must Read: "Spec Writing Guide":https://gist.github.com/ed6f642eae5d022fc2ec
 
 The DataMapper API has been divided up into three categories: public, semi-public and private. Public includes anything that the end user interacts with. Semi-public is hidden from public view, and is provided primarily for plugins.
 
