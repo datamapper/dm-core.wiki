@@ -8,14 +8,7 @@ h2. NOTES:
   The specs should skip runnung under *all* configurations except those
   that are valid.
 * When there is one failure for a random config, re-run the specs for it
-  and see if it can be reproduced. It might just be a one-time error.
-* Some failures, like for dm-aggregates, have to do with things we need
-  to coordinate with DataObjects. Those specs should be marked as pending
-  and reviewed after 1.0 launches.
-* dm-types should probably be reviewed to see if lack of some gems is
-  causing the failures. In general optional gems should not result in
-  spec failures, but rather the specs should be skipped. Any setup that
-  requires a gems should be made conditional based on it's availability.
+  and see if it can be reproduced. It might just be a one-time error..
 
 h2. dm-active_model
 
