@@ -62,3 +62,8 @@ Example Code:
   end
 </code>
 </pre>
+
+h3. General Cleanup
+
+* Remove dependency from Extlib, and use ActiveSupport, assuming libs can be cherry-picked
+* Change before/after hooks to use explicitly named callbacks, like AR.
