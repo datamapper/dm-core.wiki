@@ -1,5 +1,25 @@
 h1. Test results for DataMapper gems 
 
+h2. NOTES:
+
+* Invalid configurations, like specifying an adapter for another adapter's
+  specs should simply be skipped rather than result in an exception. Same
+  thing with running dm-transactions with the yaml or in-memory adapter.
+  The specs should skip runnung under *all* configurations except those
+  that are valid.
+* Investigate why some specs fail for all versions of ruby, but seemingly
+  pass for JRuby and/or Rubinius. In general if they fail in MRI then the
+  others should fail.
+* When there is one failure for a random config, re-run the specs for it
+  and see if it can be reproduced. It might just be a one-time error.
+* Some failures, like for dm-aggregates, have to do with things we need
+  to coordinate with DataObjects. Those specs should be marked as pending
+  and reviewed after 1.0 launches.
+* dm-types should probably be reviewed to see if lack of some gems is
+  causing the failures. In general optional gems should not result in
+  spec failures, but rather the specs should be skipped. Any setup that
+  requires a gems should be made conditional based on it's availability.
+
 h2. dm-active_model
 
 || in_memory | yaml | sqlite | mysql | postgres |
