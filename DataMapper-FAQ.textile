@@ -20,5 +20,5 @@ A) Yes! Not only can you query through a relationship, you can query through mul
 
 bc. Person.all(:pets=>Pet.first(:name=>"Bo", :breed=>"Portuguese Water Dog"))
 # => the Obama family
-Person.all("pets.breed"=>"Scottish Terrier") 
-# => GWB and family, using string based relationship targeting
+Person.all("pets.breed"=>"Scottish Terrier") # using string based relationship targeting
+# => GWB and family
