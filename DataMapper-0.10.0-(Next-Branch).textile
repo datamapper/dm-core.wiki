@@ -2,13 +2,13 @@ h1. Synopsis
 
 The purpose of this branch is fix DataMapper’s broken specs.
 
-The goal is to spec only DataMapper’s public and semi-public API and achieve full spec coverage of all DataMapper code, without using any mocks.
+The goal is to spec only DataMapper’s public and semi-public API and achieve full spec coverage of all DataMapper code, *without using any mocks*.
 
-Note: It is acceptable, and almost certainly probable, that the spec suite will have many failures while this project is ongoing. I have removed any requirement to have DO installed to run the specs, and set it up to use the in-memory adapter as the default spec adapter.
+*Note*: It is acceptable, and almost certainly probable, that the spec suite will have many failures while this project is ongoing. I have removed any requirement to have DO installed to run the specs, and set it up to use the in-memory adapter as the default spec adapter.
 
 h1. Guidelines
  
-Must Read: "Spec Writing Guide":https://gist.github.com/ed6f642eae5d022fc2ec
+*Must Read*: "Spec Writing Guide":https://gist.github.com/ed6f642eae5d022fc2ec
 
 The DataMapper API has been divided up into three categories: public, semi-public and private. Public includes anything that the end user interacts with. Semi-public is hidden from public view, and is provided primarily for plugins.
 
