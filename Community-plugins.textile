@@ -70,3 +70,4 @@ table{border:1px solid black}.
 |"annotate_properties":http://github.com/mitya/annotate_properties/         | unknown | A hybrid of DataMapper's property declarations and annotate_models Rails plugin   |
 |"information_schema":http://github.com/tpitale/information_schema/         | unknown | DataMapper Classes to Access information_schema.* in PostgreSQL 8.3    |
 |"state_machine":http://github.com/pluginaweek/state_machine                | unknown | Adds support for creating state machines for attributes on any Ruby class  edit      |
+|"database_cleaner":http://github.com/bmabey/database_cleaner/                | unknown | Strategies for cleaning databases in Ruby. Can be used to ensure a clean state for testing.      |
