@@ -1,0 +1,17 @@
+h2. Purpose of this page
+
+DataMapper development has no strict roadmap, and probably never will have one. This page lists interesting things we would like to implement in the upcoming few months.
+
+h2. 0.10.0
+
+Goal of 0.10.0 release will be to deliver lots of bug fixes that has been cooking in git to end users. DM spec suites were/are rewritten pretty much from scratch to ensure DM is solid and useable.
+
+h2. 0.11.0
+
+Some ideas for future are:
+
+* Smarter SQL generation for RDBMS adapters
+* Pluggable identity map. Why not have IM that can use any store Moneta supports, like Memcached, Tokyo Tyrant or Redis?
+* SEL will be brought back, this time implemented properly
+* There is a need to have more than one type of Query at least for purposes of full text search, which dm-is-searchable adapters may extend instead of writing everything from scratch
+* Since dm-validations can be used with pure Ruby classes, why not try to implement a DSL for embedded values that may sit on top of custom types: YAML and JSON
