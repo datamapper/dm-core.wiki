@@ -6,7 +6,7 @@ Herein lies a list of commonly encountered questions, and perhaps even some answ
 * Questions answered (either partially or fully) with links or conversations.
 * Questions answered with prose here in this document.
 
-Eventually this document will be used as source material for writing broader documentation for DataMapper, so your questions do matter!  Please add questions or answers as you can.
+The "DataMapper irc channel logs":http://irclogger.com/datamapper can be found on irclogger, and tips and other questions and answers can be found with "Alfred":http://alfred.datamapper.org/. Eventually this document will be used as source material for writing broader documentation for DataMapper, so your questions do matter!  Please add questions or answers as you can.
 
 h3. Q) Can you use dm-migrations together with `DataMapper.auto_migrate!` or `DataMapper.auto_upgrade!`?<hr>
 
