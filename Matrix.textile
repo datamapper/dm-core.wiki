@@ -322,7 +322,7 @@ h2. dm-types
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | ruby-head | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| jruby | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
+| jruby | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-validations
 
