@@ -38,7 +38,7 @@ table{border:1px solid black}.
 |"dm-timeline":http://github.com/dbussink/dm-timeline/                      | unknown | Make it easy to use temporal objects in datamapper   |
 |"dm-audited":http://github.com/dbussink/dm-audited/                        | unknown | Auditing for DataMapper::Resource objects   |
 |"dm-fuzz":http://github.com/adammck/dm-fuzz/                               | unknown | Rich property types for DataMapper, with fancy string parsing   |
-|"dm-counter-cache":http://github.com/saimonmoore/dm-counter-cache/         | unknown | Allows to transparently maintain counts on a collection association for a resource.   |
+|"dm-counter-cache":http://github.com/saimonmoore/dm-counter-cache/         | <0.10 | Allows to transparently maintain counts on a collection association for a resource.   |
 |"dm-is-taggable":http://github.com/maxime/dm-is-taggable/                  | unknown | Provides tagging support to DataMapper resources.   |
 |"dm-property-manager":http://github.com/coryodaniel/dm-property-manager/   | unknown | Manages properties between two models   |
 |"dm-slug":http://github.com/carpeliam/dm-slug/                             | unknown | Manages your slug so you don't have to.   |
@@ -49,7 +49,7 @@ table{border:1px solid black}.
 |"dm-userstamp":http://github.com/rlivsey/dm-userstamp/                     | unknown | Automatic updating of created_by_id and updated_by_id attributes   |
 |"dm-is-revisioned":http://github.com/david/dm-is-revisioned/               | unknown | Versioning plugin which is a bit more flexible than dm-is-versioned   |
 |"dm-has-versions":http://github.com/genki/dm-has-versions/                 | unknown | Adds version control to DataMapper models.   |
-|"dm-sanitizer":http://github.com/pat/dm-sanitizer/                         | unknown | Automated/configurable user input sanitization.   |
+|"dm-sanitizer":http://github.com/pat/dm-sanitizer/                         | <0.10 | Automated/configurable user input sanitization.   |
 |"dm-should":http://github.com/yukiko/dm_should/                            | unknown | Provides validation and test-code generating and a little more.   |
 |"dm-composite":http://github.com/glasner/dm-composite/                     | unknown | Support for composite properties, ie aggregations (composed_of) in ActiveRecord   |
 |"dm-is-sluggable":http://github.com/jeremyboles/dm-is-sluggable/           | unknown | Plugin for referencing Resources by 'URL slugs'.   |
