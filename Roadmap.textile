@@ -16,19 +16,11 @@ Here are some of the planned features:
 
 * Pluggable identity map. Why not have IM that can use any store Moneta supports, like Memcached, Tokyo Tyrant or Redis?
 
-* Add min/max options to numeric properties to indicate the minimum and maximum value allowed.
-** Deprecate the :size option since it really has no application besides integer display size, which can be derived from the min/max.
-
 * Simplify Adapter API
 ** create a layer in front of adapters that do not natively support inner joins, that will split up the Query, perform each part separately and
      then join the results in-memory. 
 
 * Update auto-migrate for DO adapters to use most efficient column type for a given Property
-** With MySQL use UNSIGNED if min >= 0
-** With MySQL use BIGINT, TINYINT, SMALLINT or MEDIUMINT when min/max is within range.  Always use the smallest possible type.
-** Use a CHAR if the String length is an Integer, otherwise use a VARCHAR if the length is a Range. (Range implies variable length, while an Integer implies fixed length)
-** When a String max length is greater than 255, and not part of an index, then use TINYTEXT, SMALLTEXT, MEDIUMTEXT, TEXT, LONGTEXT
-*** Use whatever is available on the target DB, always using the smallest possible type that will satisfy the constraints
 ** Make it easy for types to specify on a per-adapter basis which column types should be used for a given property
 *** When a property is added to a model in a DO backed repository, mixin a column_schema method that returns a String to be used for the column in the CREATE TABLE statement.  This will work because property objects are bound to the repository they are created under.
 
