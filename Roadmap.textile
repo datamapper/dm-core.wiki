@@ -16,27 +16,15 @@ Here are the planned features:
 
 h3. "Finalize API":http://wiki.github.com/datamapper/dm-core/roadmap-finalize-api
 
-* Finalize the Model, Collection and Resource APIs to match "this gist":http://gist.github.com/152102 
+Finalize the Model, Collection and Resource APIs to be more consistent.
 
 h3. "Identity Map":http://wiki.github.com/datamapper/dm-core/roadmap-identity-map
 
-* Updated Identity Map to use Moneta API
-* Provide a way to specify a custom IM per-model
+Update the Identity Map API.
 
 h3. "RDBMS Decoupling":http://wiki.github.com/datamapper/dm-core/roadmap-rdbms-decoupling
 
-* Move DO adapters into dm-more as:
-** dm-mysql-adapter
-** dm-postgres-adapter
-** dm-sqlite3-adapter
-** dm-oracle-adapter
-** dm-sqlserver-adapter
-* Move lib/dm-core/migrations.rb into dm-migrations
-* Move lib/dm-core/transaction.rb into dm-transaction
-* Add adapters for JRuby drivers
-** dm-h2-adapter
-** dm-derby-adapter
-** dm-hsql-adapter
+Remove RDBMS specific items from dm-core, and to a more appropriate location.
 
 h3. Property
 
