@@ -4,6 +4,7 @@ table{border:1px solid black}.
 |_. name |_. description |
 |"merb-skeleton":http://github.com/dkubb/merb-skeleton/                | A starter Merb app with common defaults      |
 |"datamapper-on-rails":http://github.com/dkubb/datamapper-on-rails/ | Sample app showing DataMapper working with Rails   |
+|"datamapper_on_rails3":http://github.com/snusnu/datamapper_on_rails3 | Sample app showing DataMapper working with Rails3 |
 
 h2. Plugins
 
