@@ -51,7 +51,7 @@ Here are some of the planned features:
 * Move Paranoid types out into dm-types
 
 * Unify Property and Type
-  * Create one DM::Property subclass for each primitive: https://gist.github.com/5a99710131190c128f6e
+  * Create one DM::Property subclass for each primitive: "Gist":https://gist.github.com/5a99710131190c128f6e
   * Move type specific code from DM::Property into subclasses
   * Move type specific options to subclasses
     * Throw exceptions when wrong option used, like :size in a String object.
