@@ -70,23 +70,23 @@ Here are some of the planned features:
 
 * Added EmbeddedValue with the same API as DM::Model, eg:
 
-    class Address
-      include DataMapper::EmbeddedValue
+  class Address
+    include DataMapper::EmbeddedValue
 
-      property :street,      String
-      property :location,    String
-      property :subdivision, String
-      property :postal_code, String
-      property :country,     String
-    end
+    property :street,      String
+    property :location,    String
+    property :subdivision, String
+    property :postal_code, String
+    property :country,     String
+  end
 
-    class User
-      include DataMapper::Resource
+  class User
+    include DataMapper::Resource
 
-      property :id,      Serial
-      property :name,    String
-      property :address, Address
-    end
+    property :id,      Serial
+    property :name,    String
+    property :address, Address
+  end
 
 * There is a need to have more than one type of Query at least for purposes of full text search, which dm-is-searchable adapters may extend instead of writing everything from scratch
 
