@@ -9,8 +9,6 @@ h2. Plugins
 
 For a list of datamapper plugins, you can "search github":http://github.com/search?type=Repositories&language=rb&q=dm&repo=&langOverride=&x=0&y=0&start_value=1 for a list of repositories containing "dm" or "datamapper" in their name or description.
 
-h3. Compatible with datamapper 0.10.0
-
 table{border:1px solid black}.
 |_. name |_. compatible versions |_. description |
 |"dm-accepts_nested_attributes":http://github.com/snusnu/dm-accepts_nested_attributes | >=0.10.0 | allows nested model assignment like activerecord |
@@ -22,11 +20,6 @@ table{border:1px solid black}.
 |"dm-is-rateable":http://github.com/snusnu/dm-is-rateable                   | >=0.10.0 | rate any DataMapper::Resource by remixing a Rating module |
 |"dm-is-taggable":http://github.com/snusnu/dm-is-taggable                   | >=0.10.0 | provides tagging support to DataMapper resources. |
 |"dm-paperclip":http://github.com/krobertson/dm-paperclip/                  | >=0.10.0 | DataMapper port of the Paperclip plugin by Thoughtbot  |
-
-h3. Unknown compatibility (please edit if you know more about the status)
-
-table{border:1px solid black}.
-|_. name |_. compatible versions |_. description |
 |"dm-polymorphic":http://github.com/hassox/dm-polymorphic/                  | unknown | An initial repo for polymorphism in datamapper   |
 |"dm-is-paginated":http://github.com/lholden/dm-is-paginated/               | unknown | Simple pagination plugin for DataMapper.   |
 |"dm-is-slug":http://github.com/aq1018/dm-is-slug/                          | unknown | Makes permalinks easy for datamapper objects   |
