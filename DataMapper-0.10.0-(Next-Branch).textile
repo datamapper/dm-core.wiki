@@ -43,3 +43,11 @@ h2. Public API
 |DataMapper::Collection|"dkubb":http://github.com/dkubb|90|NeedsExamplesforeachmethod|
 |DataMapper::Model|-|75|-|
 |DataMapper::Resource|"dbussink":http://github.com/dbussink|80|NeedsYARDdocs|
+
+h2. Semi-Public API
+
+|_.Class|_.Doc/Spec|_.Done(%)|_.Status|
+|DataMapper::Adapters::InMemoryAdapter|"Rando":http://github.com/paul|-|100|Needs Review|
+|DataMapper::Adapters::DataObjectsAdapter|"Rando":http://github.com/paul|-|80|Needs Docs|
+|DataMapper::Property|-|-|20|Docs, specs started|
+|DataMapper::Query|"dkubb":http://github.com/dkubb|-|70|Speccing|
