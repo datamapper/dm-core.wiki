@@ -34,3 +34,29 @@ There's at least the "dm-is-read_only":http://github.com/postmodern/dm-is-read_o
 ----
 
 h3. Q) "Can i set a model to create/insert only?":#create_only
+
+-----
+
+h3. Q) "I'm trying to set a `has n, :bars, :through => :bazes` relationship for my class Foo, but DM says it can't find model 'BarFoo' when i auto_migrate!":#has_n_through_model_missing
+
+A) Foo has to have a relationship declared with Baz before you can have a relationship through it.
+
+bc. class Foo
+  include DataMapper::Resource
+  property :id, Serial
+  has n, :bazes, "Baz" # explicitly specifying Baz just to make sure DataMapper doesn't get hung up on inflection
+  has n, :bars, :through => :bazes
+end
+
+bc. class Bar
+  include DataMapper::Resource
+  property :id, Serial
+  has n, :bazes, "Baz"
+  has n, :foos, :through => :bazes
+end
+
+bc. class Baz
+  include DataMapper::Resource
+  belongs_to :foo
+  belongs_to :bar
+end
