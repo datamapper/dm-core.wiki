@@ -1,0 +1,77 @@
+h2. Sample applications using datamapper
+
+table{border:1px solid black}.
+|_. name |_. description |
+|"merb-skeleton":http://github.com/dkubb/merb-skeleton/                | A starter Merb app with common defaults      |
+|"dm-datamapper-on-rails":http://github.com/dkubb/datamapper-on-rails/ | Sample app showing DataMapper working with Rails   |
+
+h2. Plugins
+
+For a list of datamapper plugins, you can "search github":http://github.com/search?type=Repositories&language=rb&q=dm&repo=&langOverride=&x=0&y=0&start_value=1 for a list of repositories containing "dm" or "datamapper" in their name or description.
+
+h3. Compatible with datamapper 0.10.0
+
+table{border:1px solid black}.
+|_. name |_. compatible versions |_. description |
+|"dm-accepts_nested_attributes":http://github.com/snusnu/dm-accepts_nested_attributes | >=0.10.0 | allows nested model assignment like activerecord |
+|"dm-is-awesome_set":http://github.com/snusnu/dm-is-awesome_set             | >=0.10.0 | A nested set for DataMapper that actually works |
+|"dm-is-cloneable":http://github.com/snusnu/dm-is-cloneable                 | >=0.10.0 | clone models with different persistable sets of attributes |
+|"dm-is-commentable":http://github.com/snusnu/dm-is-commentable             | >=0.10.0 | adds the ability to comment any model. |
+|"dm-is-localizable":http://github.com/snusnu/dm-is-localizable             | >=0.10.0 | support for localization of content in multilanguage applications |
+|"dm-is-protectable":http://github.com/snusnu/dm-is-protectable             | >=0.10.0 | allows to protect property assignment. |
+|"dm-is-rateable":http://github.com/snusnu/dm-is-rateable                   | >=0.10.0 | rate any DataMapper::Resource by remixing a Rating module |
+|"dm-is-taggable":http://github.com/snusnu/dm-is-taggable                   | >=0.10.0 | provides tagging support to DataMapper resources. |
+|"dm-paperclip":http://github.com/krobertson/dm-paperclip/                  | >=0.10.0 | DataMapper port of the Paperclip plugin by Thoughtbot  |
+
+h3. Unknown compatibility (please edit if you know more about the status)
+
+table{border:1px solid black}.
+|_. name |_. compatible versions |_. description |
+|"dm-polymorphic":http://github.com/hassox/dm-polymorphic/                  | unknown | An initial repo for polymorphism in datamapper   |
+|"dm-is-paginated":http://github.com/lholden/dm-is-paginated/               | unknown | Simple pagination plugin for DataMapper.   |
+|"dm-is-slug":http://github.com/aq1018/dm-is-slug/                          | unknown | Makes permalinks easy for datamapper objects   |
+|"dm-is-markup":http://github.com/aq1018/dm-is-markup/                      | unknown | Textile, Markdown, Wikitext support for datampper   |
+|"dm-pagination":http://github.com/genki/dm-pagination/                     | unknown | A pagination plugin for DataMapper.   |
+|"dm-mapping":http://github.com/godfat/dm-mapping/                          | unknown | Helps you manipulate an existing database.   |
+|"dm-is-schemaless":http://github.com/BrianTheCoder/dm-is-schemaless/       | unknown | Schemaless data in a traditional rdbms. Inspired by friendfeed   |
+|"dm-machinist":http://github.com/snepo/dm-machinist/                       | unknown | Machinist for DataMapper   |
+|"dm-semantic":http://github.com/pius/dm-semantic/                          | unknown | Enable Semantic Web goodness for DataMapper models.   |
+|"openid_dm_store":http://github.com/meekish/openid_dm_store/               | unknown | Add a DataMapper store to ruby-openid   |
+|"dm-forms":http://github.com/visionmedia/dm-forms/                         | unknown | Framework agnostic DataMapper model form generation   |
+|"dm-is-slugged":http://github.com/lholden/dm-is-slugged/                   | unknown | A simple DataMapper plugin to provide SEO friendly slugs.   |
+|"dm-searchable":http://github.com/dbussink/dm-searchable/                  | unknown | Very simple searching in multiple columns within a Datamapper::Resource   |
+|"dm-filters":http://github.com/assembly/dm-filters/                        | unknown | Use filters on select queries in your models. Good for access or permissions rules.   |
+|"dm-gen":http://github.com/namelessjon/dm-gen/                             | unknown | Simple generator for datamapper files   |
+|"dm-timeline":http://github.com/dbussink/dm-timeline/                      | unknown | Make it easy to use temporal objects in datamapper   |
+|"dm-audited":http://github.com/dbussink/dm-audited/                        | unknown | Auditing for DataMapper::Resource objects   |
+|"dm-fuzz":http://github.com/adammck/dm-fuzz/                               | unknown | Rich property types for DataMapper, with fancy string parsing   |
+|"dm-counter-cache":http://github.com/saimonmoore/dm-counter-cache/         | unknown | Allows to transparently maintain counts on a collection association for a resource.   |
+|"dm-is-taggable":http://github.com/maxime/dm-is-taggable/                  | unknown | Provides tagging support to DataMapper resources.   |
+|"dm-property-manager":http://github.com/coryodaniel/dm-property-manager/   | unknown | Manages properties between two models   |
+|"dm-slug":http://github.com/carpeliam/dm-slug/                             | unknown | Manages your slug so you don't have to.   |
+|"dm-service":http://github.com/BrianTheCoder/dm-service/                   | unknown | Normalize data from api calls to your local datamapper model. Maybe add caching later   |
+|"dm-mirror":http://github.com/postmodern/dm-mirror/                        | unknown | Mirror data between systems in real-time.   |
+|"dm-gitdb":http://github.com/sunfmin/dm-gitdb/                             | unknown | Add git feature to database   |
+|"dm-is-formattable":http://github.com/solnic/dm-is-formattable/            | unknown | Description missing  |
+|"dm-userstamp":http://github.com/rlivsey/dm-userstamp/                     | unknown | Automatic updating of created_by_id and updated_by_id attributes   |
+|"dm-is-revisioned":http://github.com/david/dm-is-revisioned/               | unknown | Versioning plugin which is a bit more flexible than dm-is-versioned   |
+|"dm-has-versions":http://github.com/genki/dm-has-versions/                 | unknown | Adds version control to DataMapper models.   |
+|"dm-sanitizer":http://github.com/pat/dm-sanitizer/                         | unknown | Automated/configurable user input sanitization.   |
+|"dm-should":http://github.com/yukiko/dm_should/                            | unknown | Provides validation and test-code generating and a little more.   |
+|"dm-composite":http://github.com/glasner/dm-composite/                     | unknown | Support for composite properties, ie aggregations (composed_of) in ActiveRecord   |
+|"dm-is-sluggable":http://github.com/jeremyboles/dm-is-sluggable/           | unknown | Plugin for referencing Resources by 'URL slugs'.   |
+|"dm-last":http://github.com/genki/dm-last/                                 | unknown | Offers a short-hand for Model.all.last as Model.last   |
+|"dm-mysql":http://github.com/neovintage/dm-mysql/                          | unknown | Extension for extra MySQL Options   |
+|"dm-optlock":http://github.com/moser/dm-optlock/                           | unknown | Adds optimistic locking.   |
+|"dm-templates":http://github.com/jeroenvandijk/dm_templates/               | unknown | Templates for dm_scaffold   |
+|"dm-presenter":http://github.com/nmerouze/dm-presenter/                    | unknown | Adds presenters to DataMapper.   |
+|"dm-spec":http://github.com/botanicus/dm-spec/                             | unknown | RSpec matchers for DataMapper.   |
+|"dm-fasten-the-seatbelt":http://github.com/maxime/dm-fasten-the-seat-belt/ | unknown | Provides image and file upload storage capabilities as well as image processing   |
+|"dm-ambition":http://github.com/dkubb/dm-ambition/                         | unknown | Ambition inspired API for DataMapper   |
+|"dm-geokit":http://github.com/foysavas/dm-geokit/                          | unknown | Geokit for DataMapper   |
+|"pagify":http://github.com/godfat/pagify/                                  | unknown | Pagination tools for plain Ruby, DataMapper, ActiveRecord, and other ORM.   |
+|"dm-ys":http://github.com/maiha/dm-ys/                                     | unknown | Uses html table as its schema and data powerfully like YunkerStar   |
+|"have-code":http://github.com/bkerley/have-code/                           | unknown | Friendly tinyurl-style slugs for your activerecord and datamapper objects   |
+|"dm-acts_as_constant":http://github.com/tflynn/dm-acts_as_constant/        | unknown | Version of ActsAsConstant gem for DataMapper (0.9.x)   |
+|"annotate_properties":http://github.com/mitya/annotate_properties/         | unknown | A hybrid of DataMapper's property declarations and annotate_models Rails plugin   |
+|"information_schema":http://github.com/tpitale/information_schema/         | unknown | DataMapper Classes to Access information_schema.* in PostgreSQL 8.3    |
