@@ -40,6 +40,7 @@ h3. Validations
 
 * Update dm-validations to add validations when has 1..3 used to ensure the minimal/maximal number of children is present.
 ** Should also work for has 1, has 1..n, etc
+** Should consider updating dm-constraints to add a CHECK constraint to make sure the cardinality is enforced at the DB level if possible.
 
 h3. Embedded Value
 
