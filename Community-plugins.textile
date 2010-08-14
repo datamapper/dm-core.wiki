@@ -70,8 +70,8 @@ table{border:1px solid black}.
 |"information_schema":http://github.com/tpitale/information_schema/         | unknown | DataMapper Classes to Access information_schema.* in PostgreSQL 8.3    |
 |"state_machine":http://github.com/pluginaweek/state_machine                | unknown | Adds support for creating state machines for attributes on any Ruby class  edit      |
 |"database_cleaner":http://github.com/bmabey/database_cleaner/              | unknown | Strategies for cleaning databases in Ruby. Can be used to ensure a clean state for testing.      |
-|"dm-is-published":http://github.com/kematzy/dm-is-published/               | >=0.10.0 (next) | DM plugin that provides an easy way to add different states to your models. [ live, draft, held ]     |
-|"dm-is-select":http://github.com/kematzy/dm-is-select/                     | >=0.10.0 (next) | DM plugin that makes getting the &lt;select&gt; options from a Model easier     |
+|"dm-is-published":http://github.com/kematzy/dm-is-published/               | >=0.10.0  | DM plugin that provides an easy way to add different states to your models. [ live, draft, held ]     |
+|"dm-is-select":http://github.com/kematzy/dm-is-select/                     | >=0.10.0  | DM plugin that makes getting the &lt;select&gt; options from a Model easier     |
 |"dm-is-self_referential":http://github.com/snusnu/dm-is-self_referential/  | >=0.10.0 | Allows declarative specification of self referential m:m relationships     |
 |"dm-trimmer":http://github.com/harukizaemon/dm-trimmer/  | >=0.10.0 | Removes leading and trailing blanks from property values. |
 |"dm-predefined":http://github.com/postmodern/dm-predefined/  | >=0.10.0 | A DataMapper plugin for adding predefined resources to Models. |
@@ -81,6 +81,7 @@ table{border:1px solid black}.
 | "dm-json-search":http://github.com/myobie/dm-json-search | >= 0.10.1 | Search your models with a json serialization of a query. Great for complex search forms and saving searches in the db. |
 | "dm-is-friendly":http://github.com/kabari/dm-is-friendly | >= 0.9.11 | Self-referential friendship helper |
 | "dm-money":http://github.com/shanna/dm-money | >= 0.10.0 | "BigMoney":http://github.com/shanna/big_money backed properties. |
+|"dm-actionstamps":http://github.com/kematzy/dm-actionstamps/               | >=0.10.2  | Like dm-timestamps, but for tracking User, Client, ModelName create/update actions  |
 
 h2. Compatible libraries
 
