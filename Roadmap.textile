@@ -8,19 +8,11 @@ Please review some of the features below, and if you are interested in helping w
 
 More information is coming; each feature name will be hyperlinked to a document containing more information and any open questions.
 
+The features listed below are being worked on as part of that series.
+
 h2. 0.10.x series
 
-The 0.10.0 series will likely be the last before the 1.0 release (on or before RailsConf 2010).
-
-Here are the planned features:
-
-h3. "Finalize API":http://wiki.github.com/datamapper/dm-core/roadmap-finalize-api
-
-Finalize the Model, Collection and Resource APIs to be more consistent.
-
-h3. "Identity Map":http://wiki.github.com/datamapper/dm-core/roadmap-identity-map
-
-Update the Identity Map API.
+The 0.10 series will not have any more releases. The current edge repo are all at 0.10.3 during development, but will be bumped to 0.11.0 before the RCs begin.
 
 h3. "RDBMS Decoupling":http://wiki.github.com/datamapper/dm-core/roadmap-rdbms-decoupling
 
@@ -36,11 +28,34 @@ h3. Property
 ** Throw exceptions when wrong option used, like :size in a String object.
 ** Update dm-types to inherit from DM::Property
 
+h3. General Cleanup
+
+* Remove dependency from Extlib, and use ActiveSupport, assuming libs can be cherry-picked
+* Change before/after hooks to use explicitly named callbacks, like AR.
+
+h2. 0.11.x series
+
+The 0.11.0 series will likely be the last before the 1.0 release (on or before RailsConf 2010). Previously this was going to be the 0.10 series, but due to the number of API changes we decided it would be better to bump the minor version to make it clear how many API changes there would be.
+
+h3. "Finalize API":http://wiki.github.com/datamapper/dm-core/roadmap-finalize-api
+
+Finalize the Model, Collection and Resource APIs to be more consistent.
+
+h3. "Identity Map":http://wiki.github.com/datamapper/dm-core/roadmap-identity-map
+
+Update the Identity Map API.
+
 h3. Validations
 
 * Update dm-validations to add validations when has 1..3 used to ensure the minimal/maximal number of children is present.
 ** Should also work for has 1, has 1..n, etc
 ** Should consider updating dm-constraints to add a CHECK constraint to make sure the cardinality is enforced at the DB level if possible.
+
+h3. Documentation Improvements
+* Update datamapper.org docs, and model "Django's documentation guidelines":http://jacobian.org/writing/great-documentation/.
+** Focus on short, quick tutorials, and longer topical guides for each area of DM (querying, models, validations, etc).
+
+h2. 1.x series
 
 h3. Embedded Value
 
@@ -81,6 +96,13 @@ class Country
 end
 </code>
 </pre>
+
+
+
+
+
+
+
 
 h3. General Cleanup
 
