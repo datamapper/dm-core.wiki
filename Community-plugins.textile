@@ -11,16 +11,16 @@ For a list of datamapper plugins, you can "search github":http://github.com/sear
 
 table{border:1px solid black}.
 |_. name |_. compatible versions |_. description |
-|"dm-accepts_nested_attributes":http://github.com/snusnu/dm-accepts_nested_attributes | >=0.10.0 | allows nested model assignment like activerecord |
+|"dm-accepts_nested_attributes":http://github.com/snusnu/dm-accepts_nested_attributes | >=0.9 | allows nested model assignment like activerecord |
 |"dm-is-awesome_set":http://github.com/snusnu/dm-is-awesome_set             | >=0.10.0 | A nested set for DataMapper that actually works |
-|"dm-is-cloneable":http://github.com/snusnu/dm-is-cloneable                 | >=0.10.0 | clone models with different persistable sets of attributes |
-|"dm-is-commentable":http://github.com/snusnu/dm-is-commentable             | >=0.10.0 | adds the ability to comment any model. |
+|"dm-is-cloneable":http://github.com/snusnu/dm-is-cloneable                 | >=0.9 | clone models with different persistable sets of attributes |
+|"dm-is-commentable":http://github.com/snusnu/dm-is-commentable             | >=0.9 | adds the ability to comment any model. |
 |"dm-is-configurable":http://github.com/solnic/dm-is-configurable             | >=0.10.0 | adds configuration to resources |
-|"dm-is-localizable":http://github.com/snusnu/dm-is-localizable             | >=0.10.0 | support for localization of content in multilanguage applications |
-|"dm-is-protectable":http://github.com/snusnu/dm-is-protectable             | >=0.10.0 | allows to protect property assignment. |
-|"dm-is-rateable":http://github.com/snusnu/dm-is-rateable                   | >=0.10.0 | rate any DataMapper::Resource by remixing a Rating module |
-|"dm-is-taggable":http://github.com/snusnu/dm-is-taggable                   | >=0.10.0 | provides tagging support to DataMapper resources. |
-|"dm-paperclip":http://github.com/krobertson/dm-paperclip/                  | >=0.10.0 | DataMapper port of the Paperclip plugin by Thoughtbot  |
+|"dm-is-localizable":http://github.com/snusnu/dm-is-localizable             | >=0.9 | support for localization of content in multilanguage applications |
+|"dm-is-protectable":http://github.com/snusnu/dm-is-protectable             | >=0.9 | allows to protect property assignment. |
+|"dm-is-rateable":http://github.com/snusnu/dm-is-rateable                   | >=0.9 | rate any DataMapper::Resource by remixing a Rating module |
+|"dm-is-taggable":http://github.com/snusnu/dm-is-taggable                   | >=0.9 | provides tagging support to DataMapper resources. |
+|"dm-paperclip":http://github.com/krobertson/dm-paperclip/                  | >=0.9 | DataMapper port of the Paperclip plugin by Thoughtbot  |
 |"dm-polymorphic":http://github.com/hassox/dm-polymorphic/                  | unknown | An initial repo for polymorphism in datamapper   |
 |"dm-is-paginated":http://github.com/lholden/dm-is-paginated/               | unknown | Simple pagination plugin for DataMapper.   |
 |"dm-is-slug":http://github.com/aq1018/dm-is-slug/                          | unknown | Makes permalinks easy for datamapper objects   |
