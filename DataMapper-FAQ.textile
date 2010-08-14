@@ -41,6 +41,9 @@ h3. Q) <a href="#has_n_through_model_missing">I am trying to set a relationship 
 
 A) Foo has to have a relationship declared with Baz before you can have a relationship through it.
 
+bc. require 'dm-core'
+DataMapper.setup(:default, "sqlite3::memory:")
+
 bc. class Foo
   include DataMapper::Resource
   property :id, Serial
