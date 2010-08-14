@@ -50,5 +50,5 @@ h2. Semi-Public API
 |DataMapper::Adapters::InMemoryAdapter|"Rando":http://github.com/paul|100||
 |DataMapper::Adapters::YamlAdapterAdapter|"Rando":http://github.com/paul|100||
 |DataMapper::Adapters::DataObjectsAdapter|"Rando":http://github.com/paul|100|Needs Docs|
-|DataMapper::Property|antares, "carllerche":http://github.com/carllerche |-|80|Moving property specs to a shared spec group for combining Types and Property. Needs decision on whether pending examples make sense to specify|
-|DataMapper::Query|"dkubb":http://github.com/dkubb|-|70|Speccing|
+|DataMapper::Property|antares, "carllerche":http://github.com/carllerche |80|Moving property specs to a shared spec group for combining Types and Property. Needs decision on whether pending examples make sense to specify|
+|DataMapper::Query|"dkubb":http://github.com/dkubb|70|Speccing|
