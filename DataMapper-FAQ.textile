@@ -9,7 +9,7 @@ Herein lies a list of commonly encountered questions, and perhaps even some answ
 The "DataMapper irc channel logs":http://irclogger.com/datamapper can be found on irclogger, and tips and other questions and answers can be found with "Alfred":http://alfred.datamapper.org/. Eventually this document will be used as source material for writing broader documentation for DataMapper, so your questions do matter!  Please add questions or answers as you can.
 
 h3. Q) "Can you use dm-migrations together with `DataMapper.auto_migrate!` or `DataMapper.auto_upgrade!`?":#migrations_with_auto_migrate
- 
+
 A) Yes! "you can.":http://irclogger.com/datamapper/2010-04-30#1272668299
 
 ----
@@ -24,3 +24,11 @@ Person.all("pets.breed"=>"Scottish Terrier") # using string based relationship t
 # => GWB and family
 # searching through multiple relationships using properties and query operators.
 Building.all("floors.rooms.square_footage.gt"=>1000) 
+
+----
+
+h3. Q) Can i set a model class to read only?
+
+----
+
+h3. Q) Can i set a model to create/insert only?
