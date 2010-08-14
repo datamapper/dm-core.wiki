@@ -4,32 +4,28 @@ h1. DataMapper, the ruby object relational mapper
 
 h2. Setting up a Connection
 
-bq. 
-DataMapper.setup(:default, "adapter://user:password@hostname/dbname")
+bc. DataMapper.setup(:default, "adapter://user:password@hostname/dbname")
 
 supported adapters: mysql, sqlite3, postgres, sqlite3::memory:
 additional adapters are in dm-more, (couchdb, rest, imap, file, saleforce...)
 
 *Creating a Model (with properties)*
 
-bc. 
-class Zoo
+bc. class Zoo
   include DataMapper::Resource
   property :id, Serial
 end
 
 *Properties*
 
-bq. 
-property :id,   Serial               # auto-incrementing PK
+bc. property :id,   Serial               # auto-incrementing PK
 property :name, String, :key => true # natural key
 
 you must specify >= 1 key, CPK support 100%
 
 *available data-types*
 
-bq. 
-property :description, Text # (lazy by default)
+bc. property :description, Text # (lazy by default)
 property :created_at,  DateTime
 property :open,        Boolean
 property :admission,   BigDecimal
@@ -51,15 +47,13 @@ require dm-types for
 
 *Finders*
 
-bq. 
-Zoo.get(PK_HERE)
+bc. Zoo.get(PK_HERE)
 Zoo.first({see_below})
 Zoo.all({see_below})
 
 *Finder Options (pass as hash)*
 
-bq. 
-:conditions => ["property = ? and property = ?", 'value', 'value']
+bc. :conditions => ["property = ? and property = ?", 'value', 'value']
 :conditions => {:property => 'value', ...}
 :property => 'ZooNameHere' 
 # any non-standard key => value pair is assumed a condition if not 
@@ -76,14 +70,12 @@ bq.
 
 Finder Gotcha
 
-bq. 
-:order => [:created_at.desc, ...] # descending sort
+bc. :order => [:created_at.desc, ...] # descending sort
                         .asc        # ascending
 
 *Associations*
 
-bq. 
-  has 1                    # has_one
+bc. has 1                    # has_one
   has n                    # has_many
   belongs_to :things   
   has n, :more_things, :through => :things
@@ -92,8 +84,7 @@ bq.
 *Association Options*
   (any Finder Options)
 
-bq. 
-:model => 'ClassNameHere'
+bc. :model => 'ClassNameHere'
 :order => [:property.desc]
 :child_key => [:property, ...]
 :through => :other_association
@@ -101,8 +92,7 @@ bq.
 
 *Validations (require 'dm-validations')*
 
-bq. 
-validates_present     :title
+bc. validates_present     :title
 validates_is_number   :rating
 validates_format      :email, :as => :email_address
 validates_length      :summary, :in => (1..100)
@@ -113,14 +103,12 @@ validates_with_method (do...end, :method_name)
 *Callbacks AKA "Hooks"*
   Object-level
 
-bq.  
-before :method_name, (do...end, :another_method_name)
+bc. before :method_name, (do...end, :another_method_name)
 after  :method_name, (do...end, :another_method_name)
 
 Class-level
 
-bq. 
-before_class_method :method_name, (do...end, :another_method_name)
+bc. before_class_method :method_name, (do...end, :another_method_name)
 after_class_method  :method_name, (do...end, :another_method_name)
 
 *Callbacks Gotcha*
@@ -131,19 +119,16 @@ after_class_method  :method_name, (do...end, :another_method_name)
 *Misc. Stuff & Gotchas*
   Single Table Inheritance
 
-bq.     
-property :type, Discriminator # then inherit from this model
+bc. property :type, Discriminator # then inherit from this model
 
 *Paranoia*
 
-bq. 
-property :deleted_at, ParanoidDateTime
+bc. property :deleted_at, ParanoidDateTime
 property :deleted,    ParanoidBoolean
 
 *Multiple DB Connections*
 
-bq. 
-DataMapper.setup(:external, "adapter://username:password@hostname/dbname")
+bc. DataMapper.setup(:external, "adapter://username:password@hostname/dbname")
 DataMapper.repository(:external) do...end
 
 Association: has n, :things, :repository => repository(:external)
