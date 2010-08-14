@@ -6,6 +6,8 @@ h4. Adapter testing and cleanup
 
 h4. MongoDB Adapter
 
+Someone should check if solnic needs any assistance with his "MongoDB Adapter":http://github.com/solnic/dm-mongo-adapter !
+
 h4. Cassandra Adapter
 
 h4. Hadoop interfaces
