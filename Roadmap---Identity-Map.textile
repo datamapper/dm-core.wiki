@@ -1,0 +1,37 @@
+DataMapper's Identity Map allows you to retrieve a Resource from the datastore multiple times, and know that there is only one copy of the Resource in memory at once.  The IM is consulted before Model#get and Collection#get actually fetch the results from the datastore, so there are also some performance benefits to using an IM.  It may even be possible to consult the IM for #first, #last and #all queries if the key is provided in the Query, but this is not currently being done by DM (but may in the future).
+
+The DataMapper::IdentityMap class inherits from Hash, and DM uses only the #[], #[]= and #delete methods.  This is fine for most use cases, but some people have asked about using other backends like "Redis":http://code.google.com/p/redis/, "Memcached":http://memcached.org/ or "Tokyo Cabinet":http://1978th.net/tokyocabinet/ to store their Resources, and we would like to provide this ability.
+
+"Moneta":http://github.com/wycats/moneta provides an interface to key/value datastores that is identical to the DataMapper IM interface.  We would like to make it possible to specify an IM class to use on a per-model basis, along with any options that are needed to pass to the IM constructor.  If an IM class is not specified, then we would default to DataMapper::IdentityMap.
+
+The exact syntax is still up for debate, but I ("dkubb":http://github.com/dkubb) was thinking something like the following when there are no extra options to pass:
+
+<pre>
+<code>
+  class User
+    include DataMapper::Resource
+
+    identity_map Moneta::Redis
+
+    property :id,      Serial
+    property :name,    String
+  end
+</code>
+</pre>
+
+And something like this when there are options to provide to the IM constructor:
+
+<pre>
+<code>
+  class User
+    include DataMapper::Resource
+
+    identity_map Moneta::Memcache, :server => 'localhost:11211'
+
+    property :id,      Serial
+    property :name,    String
+  end
+</code>
+</pre>
+
+I don't know if it would make sense to allow the default IM to be specified for a repository, but perhaps it would.  I would be open to suggestions on how this should look.
