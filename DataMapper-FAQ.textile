@@ -13,3 +13,10 @@ h3. Q) Can you use dm-migrations together with `DataMapper.auto_migrate!` or `Da
 A) Yes! "you can.":http://irclogger.com/datamapper/2010-04-30#1272668299
 
 ----
+
+h3. Q) OMG Can I query through a relationship?
+
+A) Yes! Not only can you query through a relationship, you can query through multiple relationships, down to the property level.  Example:
+
+bc. Person.all(:pets=>Pet.first(:name=>"Bo", :breed=>"Portuguese Water Dog")) # => the Obama family
+Person.all("pets.breed"=>"Scottish Terrier") # => GWB and family
