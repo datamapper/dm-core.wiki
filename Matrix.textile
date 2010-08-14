@@ -160,9 +160,11 @@ h2. dm-rails
 h2. dm-serializer
 
 || in_memory | yaml | sqlite | mysql | postgres |
-| 1.8.6 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
+| 1.8.6 | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+
+NOTE: specs only pass with 1.8.6 when using extlib. AS is not compatible with 1.8.6.
 
 h2. dm-sqlite-adapter
 
