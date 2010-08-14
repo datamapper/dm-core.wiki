@@ -45,4 +45,4 @@ table{border:1px solid black}.
 |"dm-tokyo-cabinet-adapter":http://github.com/deepfryed/dm-tokyo-cabinet-adapter/ | unknown | DataMapper Tokyo Cabinet TDB (table store) Adapter.  edit    |
 |"dm-ldap-adapter":http://github.com/irjudson/dm-ldap-adapter/                    | unknown | New style LDAP Adapter for Datamapper   |
 |"dm-salesforce":http://github.com/halorgium/dm-salesforce/                       | unknown | SalesForce Adapter  |
-|"dm-rdf-adapter":http://github.com/bendiken/dm-rdf/                              | >=0.10.0 | RDF.rb Adapter  |
+|"dm-rdf-adapter":http://github.com/bendiken/dm-rdf/                              | >=0.10.0 | DataMapper adapter for RDF storage systems. |
