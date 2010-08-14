@@ -15,6 +15,7 @@ table{border:1px solid black}.
 |"dm-is-awesome_set":http://github.com/snusnu/dm-is-awesome_set             | >=0.10.0 | A nested set for DataMapper that actually works |
 |"dm-is-cloneable":http://github.com/snusnu/dm-is-cloneable                 | >=0.10.0 | clone models with different persistable sets of attributes |
 |"dm-is-commentable":http://github.com/snusnu/dm-is-commentable             | >=0.10.0 | adds the ability to comment any model. |
+|"dm-is-configurable":http://github.com/solnic/dm-is-configurable             | >=0.10.0 | adds configuration to resources |
 |"dm-is-localizable":http://github.com/snusnu/dm-is-localizable             | >=0.10.0 | support for localization of content in multilanguage applications |
 |"dm-is-protectable":http://github.com/snusnu/dm-is-protectable             | >=0.10.0 | allows to protect property assignment. |
 |"dm-is-rateable":http://github.com/snusnu/dm-is-rateable                   | >=0.10.0 | rate any DataMapper::Resource by remixing a Rating module |
