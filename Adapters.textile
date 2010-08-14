@@ -46,3 +46,4 @@ table{border:1px solid black}.
 |"dm-adapter-simpledb":http://github.com/jeremyboles/dm-adapter-simpledb/         | unknown  | A DataMapper adapter for SimpleDB  |
 |"dm-ssbe-adapter":http://github.com/absperf/dm-ssbe-adapter/                     | unknown  | An adapter for the SystemShepherd flavor of REST   |
 |"dm-tokyo-cabinet-adapter":http://github.com/deepfryed/dm-tokyo-cabinet-adapter/ | unknown  | DataMapper Tokyo Cabinet TDB (table store) Adapter.  edit    |
+|"dm-mongo-adapter":http://github.com/solnic/dm-mongo-adapter/ | >=0.10.0 | DataMapper MongoDB Adapter    |
