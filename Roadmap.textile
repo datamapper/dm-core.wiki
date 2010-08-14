@@ -57,7 +57,7 @@ h3. Documentation Improvements
 
 h2. 1.x series
 
-h3. Embedded Value
+h3. "Embedded Value":http://wiki.github.com/datamapper/dm-core/roadmap-embedded_value
 
 * Add EmbeddedValue (EV) with the same API as DM::Model
 * Update dm-validations to work with an EV.
