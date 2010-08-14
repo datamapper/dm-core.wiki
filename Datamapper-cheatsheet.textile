@@ -153,7 +153,6 @@ bc.
 DataMapper.setup(:colors_db,  "sqlite3:path/to/colors.db")
 class Color
        include DataMapper::Resource
-
        def self.default_repository_name
          :colors_db
        end
