@@ -4,7 +4,7 @@ DataMapper development is community driven, and priority is based on contributor
 
 h2. 0.10.x series
 
-The 0.10.0 series will likely be the last before the 1.0 release (RailsConf 2010).
+The 0.10.0 series will likely be the last before the 1.0 release (on or before RailsConf 2010).
 
 Here are the planned features:
 
