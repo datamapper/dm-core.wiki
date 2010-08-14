@@ -1,3 +1,9 @@
 Welcome to the dm-core wiki! These pages are primarily for contributors. User documentation can be found at "DataMapper.org.":http://datamapper.org API documentation can be found on "rdoc.info for DataMapper.":http://rdoc.info/projects/datamapper/dm-core
 
 If you'd like to contribute please see "the contributions page on DataMapper.org":http://datamapper.org/contribute as well as the [[Roadmap]] and other associated wiki pages.
+
+h3. Other useful links
+
+"Continuous Integration":http://ci.datamapper.org/
+"Bug Tracking in Lighthouse":http://datamapper.lighthouseapp.com/projects/20609-datamapper/overview
+"Google Group":http://groups.google.com/group/datamapper/
