@@ -19,25 +19,25 @@ Here are some of the planned features:
 * SEL will be brought back, this time implemented properly
 
 * Add min/max options to numeric properties to indicate the minimum and maximum value allowed.
-  ** Deprecate the :size option since it really has no application besides integer display size, which can be derived from the min/max.
+** Deprecate the :size option since it really has no application besides integer display size, which can be derived from the min/max.
 
 * Simplify Adapter API
-  ** create a layer in front of adapters that do not natively support inner joins, that will split up the Query, perform each part separately and
+** create a layer in front of adapters that do not natively support inner joins, that will split up the Query, perform each part separately and
      then join the results in-memory. 
 
 * Update auto-migrate for DO adapters to use most efficient column type for a given Property
-  ** With MySQL use UNSIGNED if min >= 0
-  ** With MySQL use BIGINT, TINYINT, SMALLINT or MEDIUMINT when min/max is within range.  Always use the smallest possible type.
-  ** Use a CHAR if the String length is an Integer, otherwise use a VARCHAR if the length is a Range. (Range implies variable length, while an Integer implies fixed length)
-  ** When a String max length is greater than 255, and not part of an index, then use TINYTEXT, SMALLTEXT, MEDIUMTEXT, TEXT, LONGTEXT
-    ** Use whatever is available on the target DB, always using the smallest possible type that will satisfy the constraints
-  ** Make it easy for types to specify on a per-adapter basis which column types should be used for a given property
-    ** When a property is added to a model in a DO backed repository, mixin a column_schema method that returns a String to be used for the column in the CREATE TABLE statement.  This will work because property objects are bound to the repository they are created under.
+** With MySQL use UNSIGNED if min >= 0
+** With MySQL use BIGINT, TINYINT, SMALLINT or MEDIUMINT when min/max is within range.  Always use the smallest possible type.
+** Use a CHAR if the String length is an Integer, otherwise use a VARCHAR if the length is a Range. (Range implies variable length, while an Integer implies fixed length)
+** When a String max length is greater than 255, and not part of an index, then use TINYTEXT, SMALLTEXT, MEDIUMTEXT, TEXT, LONGTEXT
+*** Use whatever is available on the target DB, always using the smallest possible type that will satisfy the constraints
+** Make it easy for types to specify on a per-adapter basis which column types should be used for a given property
+*** When a property is added to a model in a DO backed repository, mixin a column_schema method that returns a String to be used for the column in the CREATE TABLE statement.  This will work because property objects are bound to the repository they are created under.
 
 ** Update auto-upgrade for DO adapters to introspect the DB and non-destructive things like lengthen columns, or changing NOT NULL to NULL allowed. (using a dm-reflections gem)
-  ** Could even inspect the values in the table and perform the change provided nothing will be truncated or altered.
-  ** Non-Unique Indexes can be added/removed at will
-  ** Unique indexes can be added provided the actual data really is unique
+** Could even inspect the values in the table and perform the change provided nothing will be truncated or altered.
+** Non-Unique Indexes can be added/removed at will
+** Unique indexes can be added provided the actual data really is unique
 
 ** Move DO adapters into dm-more as dm-mysql-adapter, dm-postgres-adapter and dm-sqlite3-adapter
 
@@ -46,23 +46,23 @@ Here are some of the planned features:
 * Move lib/dm-core/transaction.rb into dm-transaction
 
 * Convert DataMapper::Logger to inherit from Extlib::Logger
-  ** Remove Merb specific code from Extlib::Logger
+** Remove Merb specific code from Extlib::Logger
 
 * Move Paranoid types out into dm-types
 
 * Unify Property and Type
-  ** Create one DM::Property subclass for each primitive: "Gist":https://gist.github.com/5a99710131190c128f6e
-  ** Move type specific code from DM::Property into subclasses
-  ** Move type specific options to subclasses
-    *** Throw exceptions when wrong option used, like :size in a String object.
-  ** Update dm-types to inherit from DM::Property
+** Create one DM::Property subclass for each primitive: "Gist":https://gist.github.com/5a99710131190c128f6e
+** Move type specific code from DM::Property into subclasses
+** Move type specific options to subclasses
+*** Throw exceptions when wrong option used, like :size in a String object.
+** Update dm-types to inherit from DM::Property
 
 * Update dm-validations to mix-in behavior into the DM::Property subclass
-  ** Make as much as possible introspectable, even error message templates.
-  ** Mix-in a method into the Property that makes it easy to check a Resource and see if it's ivar(s) are valid
+** Make as much as possible introspectable, even error message templates.
+** Mix-in a method into the Property that makes it easy to check a Resource and see if it's ivar(s) are valid
 
 * Update dm-validations to add validations when has 1..3 used to ensure the minimal/maximal number of children is present.
-  ** Should also work for has 1, has 1..n, etc
+** Should also work for has 1, has 1..n, etc
 
 * Allow :order => nil to be specified in Model#all and Collection#all and would result in the storage engine not ordering the results at all.
 
