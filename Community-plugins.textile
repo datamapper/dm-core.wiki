@@ -75,5 +75,5 @@ table{border:1px solid black}.
 |"dm-is-self_referential":http://github.com/snusnu/dm-is-self_referential/  | >=0.10.0 | Allows declarative specification of self referential m:m relationships     |
 |"dm-trimmer":http://github.com/harukizaemon/dm-trimmer/  | >=0.10.0 | Removes leading and trailing blanks from property values. |
 |"dm-predefined":http://github.com/postmodern/dm-predefined/  | >=0.10.0 | A DataMapper plugin for adding predefined resources to Models. |
-| "dm-pagination":http://github.com/visionmedia/dm-pagination | >=0.10.0 |  Pagination and flexible html rendering plugin |
+| "dm-pagination":http://github.com/visionmedia/dm-pagination | >=0.10.0 |  Feature rich pagination and flexible html rendering plugin |
 | "dm-lock":http://github.com/visionmedia/dm-lock | >=0.10.0 | Locking utilities plugin, optimistic locking etc |
