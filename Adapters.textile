@@ -28,7 +28,7 @@ table{border:1px solid black}.
 |"dm-sphinx-adapter":http://github.com/shanna/dm-sphinx-adapter/                  | 0.9 | A Sphinx DataMapper adapter.  |
 |"dm-redis-adapter":http://github.com/whoahbot/dm-redis-adapter/                  | unknown | A DataMapper adapter for redis  |
 |"dm-adapter-simpledb":http://github.com/jeremyboles/dm-adapter-simpledb/         | unknown | A DataMapper adapter for SimpleDB  |
-|"dm-ldap-adapter":http://github.com/mkristian/dm-ldap-adapter/                   | unknown | ldap-adapter for datamapper  |
+|"dm-ldap-adapter":http://github.com/mkristian/dm-ldap-adapter/                   | 0.9 | ldap-adapter for datamapper  |
 |"dm-gvideo-adapter":http://github.com/mattetti/dm-gvideo-adapter/                | unknown | DataMapper adapter for google video  |
 |"dm-imap-adapter":http://github.com/vanpelt/dm-imap-adapter/                     | unknown | An IMAP adapter for DataMapper. Supports reading, writing, updating... the whole works.|
 |"dm-tokyo-adapter":http://github.com/shanna/dm-tokyo-adapter/                    | >=0.10.0 | Tokyo Cabinet/Tyrant Table Store DataMapper Adapters   |
