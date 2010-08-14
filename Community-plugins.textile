@@ -26,7 +26,7 @@ table{border:1px solid black}.
 |"dm-is-slug":http://github.com/aq1018/dm-is-slug/                          | unknown | Makes permalinks easy for datamapper objects   |
 |"dm-is-markup":http://github.com/aq1018/dm-is-markup/                      | unknown | Textile, Markdown, Wikitext support for datampper   |
 |"dm-pagination":http://github.com/genki/dm-pagination/                     | unknown | A pagination plugin for DataMapper.   |
-|"dm-mapping":http://github.com/godfat/dm-mapping/                          | unknown | Helps you manipulate an existing database.   |
+|"dm-is-reflective":http://github.com/godfat/dm-is-reflective/                          | >=0.10.0 | Helps you manipulate an existing database.   |
 |"dm-is-schemaless":http://github.com/BrianTheCoder/dm-is-schemaless/       | unknown | Schemaless data in a traditional rdbms. Inspired by friendfeed   |
 |"dm-machinist":http://github.com/snepo/dm-machinist/                       | unknown | Machinist for DataMapper   |
 |"dm-semantic":http://github.com/pius/dm-semantic/                          | unknown | Enable Semantic Web goodness for DataMapper models.   |
