@@ -1,6 +1,6 @@
 h2. Purpose of this page
 
-DataMapper development is community driven, and priority is based on contributor need.  This page lists the things the contributors are interested in seeing in DataMapper prior to 1.0
+DataMapper development is community driven, and priority is based on contributor need. This page lists the things the contributors are interested in seeing in DataMapper prior to 1.0
 
 h2. 0.10.x series
 
@@ -9,9 +9,7 @@ The 0.10.0 series will likely be the last before the 1.0 release (no release dat
 Here are some of the planned features:
 
 * Updated Identity Map to use Moneta API, and provide a way to specify a custom IM per-model
-
 ** Move DO adapters into dm-more as dm-mysql-adapter, dm-postgres-adapter and dm-sqlite3-adapter
-
 ** Move lib/dm-core/migrations.rb into dm-migrations
 
 * Move lib/dm-core/transaction.rb into dm-transaction
