@@ -49,5 +49,5 @@ h2. Semi-Public API
 |_.Class|_.Doc/Spec|_.Done(%)|_.Status|
 |DataMapper::Adapters::InMemoryAdapter|"Rando":http://github.com/paul|-|90|Needs Model#all replaced|
 |DataMapper::Adapters::DataObjectsAdapter|"Rando":http://github.com/paul|-|80|Needs Docs|
-|DataMapper::Property|-|-|20|Docs, specs started|
+|DataMapper::Property|antares|-|80|Needs decision on whether pending examples make sense to specify|
 |DataMapper::Query|"dkubb":http://github.com/dkubb|-|70|Speccing|
