@@ -23,7 +23,7 @@ h3. "Identity Map":http://wiki.github.com/datamapper/dm-core/roadmap-identity-ma
 * Updated Identity Map to use Moneta API
 * Provide a way to specify a custom IM per-model
 
-h3. RDBMS Decoupling
+h3. "RDBMS Decoupling":Roadmap - RDBMS Decoupling
 
 * Move DO adapters into dm-more as:
 ** dm-mysql-adapter
