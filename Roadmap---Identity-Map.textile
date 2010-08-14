@@ -35,3 +35,9 @@ And something like this when there are options to provide to the IM constructor:
 </pre>
 
 I don't know if it would make sense to allow the default IM to be specified for a repository, but perhaps it would.  I would be open to suggestions on how this should look.
+
+h2. Implementation Notes
+
+* We don't want any hard dependencies on Moneta from within dm-core
+* The Identity Map configuration should be inherited by subclasses, and overriding it in the subclass should not affect the parent class or any siblings. The inherited() hooks in DM::Model should dup/copy the configuration to the subclass.
+* The default Identity Map should be the DM::IdentityMap class provided with DM. It should be set on the DM::Model instance, and overriding it there should set the default for it's descendants.
