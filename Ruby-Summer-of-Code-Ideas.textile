@@ -26,6 +26,12 @@ h4. Veritas
 
 "Veritas":http://github.com/dkubb/veritas is an effort to build a "Relational Algebra":http://en.wikipedia.org/wiki/Relational_Algebra system for DataMapper, which may eventually provide a common querying and data processing capabilities across relational and non-relational datastores.
 
+h2. Properties
+
+h4. Embedded Values
+
+As listed on the "Roadmap":http://wiki.github.com/datamapper/dm-core/roadmap it would be useful to have Embeddable Values which would allow one to nest Models within each other as if they were inline properties.
+
 h2. DataObjects
 
 h4. ActiveRecord integration
