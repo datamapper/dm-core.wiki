@@ -8,7 +8,7 @@ The 0.10.0 series will likely be the last before the 1.0 release (on or before R
 
 Here are the planned features:
 
-h3. Finalize API
+h3. "Finalize API":http://wiki.github.com/datamapper/dm-core/roadmap-finalize-api
 
 * Finalize the Model, Collection and Resource APIs to match "this gist":http://gist.github.com/152102 
 
