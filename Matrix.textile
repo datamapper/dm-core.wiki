@@ -1,0 +1,1149 @@
+h1. Test results for DataMapper gems 
+
+h2 dm-active_model
+
+* 1.8.6
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.8.7
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.9.1
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+
+h2 dm-adjust
+
+* 1.8.6
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.8.7
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.9.1
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:green}pass%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+h2 dm-aggregates
+
+* 1.8.6
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+* 1.8.7
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+* 1.9.1
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+h2 dm-ar-finders
+
+* 1.8.6
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.8.7
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.9.1
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+h2 dm-cli
+
+* 1.8.6
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.8.7
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.9.1
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+h2 dm-constraints
+
+* 1.8.6
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.8.7
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.9.1
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+h2 dm-core
+
+* 1.8.6
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.8.7
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.9.1
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+h2 dm-do-adapter
+
+* 1.8.6
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+* 1.8.7
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+* 1.9.1
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+h2 dm-is-list
+
+* 1.8.6
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.8.7
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.9.1
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:green}pass%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+h2 dm-is-nested_set
+
+* 1.8.6
+** in_memory - %{color:green}pass%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.8.7
+** in_memory - %{color:green}pass%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.9.1
+** in_memory - %{color:green}pass%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:green}pass%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+h2 dm-is-remixable
+
+* 1.8.6
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.8.7
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.9.1
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+h2 dm-is-searchable
+
+* 1.8.6
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.8.7
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.9.1
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+h2 dm-is-state_machine
+
+* 1.8.6
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.8.7
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.9.1
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+h2 dm-is-tree
+
+* 1.8.6
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.8.7
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.9.1
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+h2 dm-is-versioned
+
+* 1.8.6
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:green}pass%
+
+* 1.8.7
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:green}pass%
+
+* 1.9.1
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+h2 dm-migrations
+
+* 1.8.6
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.8.7
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.9.1
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+h2 dm-mysql-adapter
+
+* 1.8.6
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+* 1.8.7
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+* 1.9.1
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+h2 dm-observer
+
+* 1.8.6
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.8.7
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.9.1
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+h2 dm-oracle-adapter
+
+* 1.8.6
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+* 1.8.7
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+* 1.9.1
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+h2 dm-postgres-adapter
+
+* 1.8.6
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.8.7
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.9.1
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+h2 dm-rails
+
+* 1.8.6
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+* 1.8.7
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+* 1.9.1
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+h2 dm-serializer
+
+* 1.8.6
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+* 1.8.7
+** in_memory - %{color:red}fail%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.9.1
+** in_memory - %{color:red}fail%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+h2 dm-sqlite-adapter
+
+* 1.8.6
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.8.7
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.9.1
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+h2 dm-sqlserver-adapter
+
+* 1.8.6
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+* 1.8.7
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+* 1.9.1
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+h2 dm-sweatshop
+
+* 1.8.6
+** in_memory - %{color:green}pass%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.8.7
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+* 1.9.1
+** in_memory - %{color:green}pass%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+h2 dm-tags
+
+* 1.8.6
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+* 1.8.7
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+* 1.9.1
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+h2 dm-timestamps
+
+* 1.8.6
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.8.7
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.9.1
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+h2 dm-transactions
+
+* 1.8.6
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.8.7
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.9.1
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:green}pass%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+h2 dm-types
+
+* 1.8.6
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+* 1.8.7
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.9.1
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+h2 dm-validations
+
+* 1.8.6
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.8.7
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.9.1
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:red}fail%
+** yaml      - %{color:red}fail%
+** sqlite    - %{color:red}fail%
+** mysql     - %{color:red}fail%
+** postgres  - %{color:red}fail%
+
+h2 dm-yaml-adapter
+
+* 1.8.6
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.8.7
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* 1.9.1
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* jruby
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
+
+* rbx
+** in_memory - %{color:green}pass%
+** yaml      - %{color:green}pass%
+** sqlite    - %{color:green}pass%
+** mysql     - %{color:green}pass%
+** postgres  - %{color:green}pass%
