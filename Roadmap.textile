@@ -14,7 +14,7 @@ The 0.10.0 series will likely be the last before the 1.0 release (no release dat
 
 Here are some of the planned features:
 
-* Pluggable identity map. Why not have IM that can use any store Moneta supports, like Memcached, Tokyo Tyrant or Redis?
+* Updated Identity Map to use Moneta API, and provide a way to specify a custom IM per-model
 
 ** Move DO adapters into dm-more as dm-mysql-adapter, dm-postgres-adapter and dm-sqlite3-adapter
 
