@@ -36,7 +36,10 @@ h3. Validations
 
 h3. Embedded Value
 
-* Added EmbeddedValue with the same API as DM::Model, eg:
+* Add EmbeddedValue (EV) with the same API as DM::Model
+* Update dm-validations to work with an EV.
+
+Example Code:
 
 <pre>
 <code>
