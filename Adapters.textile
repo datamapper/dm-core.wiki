@@ -39,7 +39,7 @@ table{border:1px solid black}.
 |"dm-isbndb-adapter":http://github.com/senny/dm-isbndb-adapter/                   | unknown  | A DataMapper adapter for isbndb   |
 |"dm-jdbc-adapter":http://github.com/bernerdschaefer/dm-jdbc-adapter/             | unknown  | JDBC Adapter for DM   |
 |"dm-ldap-adapter":http://github.com/irjudson/dm-ldap-adapter/                    | unknown  | New style LDAP Adapter for Datamapper   |
-|"dm-persevere-adapter":http://github.com/irjudson/dm-persevere-adapter/          | unknown  | Datamapper adapter for persevere datastore.   |
+|"dm-persevere-adapter":http://github.com/yogo/dm-persevere-adapter/          | >=0.10.0  | Datamapper adapter for persevere datastore.   |
 |"dm-redis-adapter":http://github.com/whoahbot/dm-redis-adapter/                  | unknown  | A DataMapper adapter for redis  |
 |"dm-s3-adapter":http://github.com/paul/dm-s3-adapter/                            | unknown  | An adapter for using Amazon's S3 with DataMapper   |
 |"dm-salesforce":http://github.com/halorgium/dm-salesforce/                       | unknown  | SalesForce Adapter  |
