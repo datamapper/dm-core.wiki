@@ -2,12 +2,6 @@ h2. Purpose of this page
 
 DataMapper development is community driven, and priority is based on contributor need.  This page lists the things the contributors are interested in seeing in DataMapper prior to 1.0
 
-h2. 0.10.0
-
-The goal of the 0.10.0 release is to spec the intended behavior of the 0.9 series.  The public API changes should be minimal, and when there are changes the old interfaces should continue to work but display warnings.
-
-The semipublic API has some changes, especially for Adapters.  The changes will likely break existing adapters, but the benefit will be that compliant adapters will support OR, AND, NOT queries both flat and nested.
-
 h2. 0.10.x series
 
 The 0.10.0 series will likely be the last before the 1.0 release (no release date).
