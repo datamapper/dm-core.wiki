@@ -10,7 +10,7 @@ Here are the planned features:
 
 h3. Finalize API
 
-* Finalize the Model, Collection and Resource APIs to match (this gist)[http://gist.github.com/152102].
+* Finalize the Model, Collection and Resource APIs to match "this gist":http://gist.github.com/152102 
 
 h3. Identity Map
 
