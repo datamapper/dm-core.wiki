@@ -12,10 +12,6 @@ h1. Guidelines
 
 The DataMapper API has been divided up into three categories: public, semi-public and private. Public includes anything that the end user interacts with. Semi-public is hidden from public view, and is provided primarily for plugins.
 
-Anything that is NOT a public or plugin API should not be specced. All the functionality of private methods should be specced through the private API.
+All public and semipublic API code must include specs and be documented using the YARD documentation format.
 
-All public and semi-public API code must include specs, while private API code must never be specced directly.
-
-All public and semi-public API code should be documented using the YARD documentation format prior to writing it’s specs.
-
-Using mocks within the specs will result in instance revocation of your commit access. No exceptions.
+Anything that not part of the public and semipublic API should not be directly specced, since the public/semipublic specs should cover that code indirectly.  Code that cannot be reached through public/semi-public specs should be considered part of a "dead code path" and removed.
