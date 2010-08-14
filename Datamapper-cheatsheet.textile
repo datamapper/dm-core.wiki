@@ -86,14 +86,14 @@ bq.
   has 1                    # has_one
   has n                    # has_many
   belongs_to :things   
-  has n, :things, :through => :more_things
+  has n, :more_things, :through => :things
   has n, :things, :through => Resource # has_and_belongs_to_many
 
 *Association Options*
   (any Finder Options)
 
 bq. 
-:class_name => 'ClassNameHere'
+:model => 'ClassNameHere'
 :order => [:property.desc]
 :child_key => [:property, ...]
 :through => :other_association
@@ -144,15 +144,16 @@ property :deleted,    ParanoidBoolean
 
 bq. 
 DataMapper.setup(:external, "adapter://username:password@hostname/dbname")
-repository(:external) do...end
+DataMapper.repository(:external) do...end
 
 Association: has n, :things, :repository => repository(:external)
 Finder: Thing.all(:repository => repository(:external))
 
 bq. 
+DataMapper.setup(:colors_db,  "sqlite3:path/to/colors.db")
 class Color
        include DataMapper::Resource
-       DataMapper.setup(:colors_db,  "sqlite3:path/to/colors.db")
+
        def self.default_repository_name
          :colors_db
        end
