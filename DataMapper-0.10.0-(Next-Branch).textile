@@ -37,12 +37,12 @@ h2. Public API
 |_.Class|_.Doc/Spec|_.Done(%)|_.Status|
 |DataMapper::Association|"dph":http://github.com/dph "dbussink":http://github.com/dbussink|100|Complete|
 |DataMapper::Association::ManyToMany|"dkubb":http://github.com/dkubb|30|Started|
-|DataMapper::Association::ManyToOne|"dbussink":http://github.com/dbussink|100|RefactoredOut|
-|DataMapper::Association::OneToMany|"dkubb":http://github.com/dkubb|90|Needsdocs|
+|DataMapper::Association::ManyToOne|"dbussink":http://github.com/dbussink|100|Refactored Out|
+|DataMapper::Association::OneToMany|"dkubb":http://github.com/dkubb|90|Needs docs|
 |DataMapper::Association::OneToOne|"aq1018":http://github.com/aq1018|30|Started|
-|DataMapper::Collection|"dkubb":http://github.com/dkubb|90|NeedsExamplesforeachmethod|
+|DataMapper::Collection|"dkubb":http://github.com/dkubb|90|NeedsExamples for each method|
 |DataMapper::Model|-|75|-|
-|DataMapper::Resource|"dbussink":http://github.com/dbussink|80|NeedsYARDdocs|
+|DataMapper::Resource|"dbussink":http://github.com/dbussink|80|Needs YARD docs|
 
 h2. Semi-Public API
 
