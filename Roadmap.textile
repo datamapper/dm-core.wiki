@@ -67,3 +67,5 @@ h3. General Cleanup
 
 * Remove dependency from Extlib, and use ActiveSupport, assuming libs can be cherry-picked
 * Change before/after hooks to use explicitly named callbacks, like AR.
+* Update datamapper.org docs, and model "Django's documentation guidelines":http://jacobian.org/writing/great-documentation/.
+** Focus on short, quick tutorials, and longer topical guides for each area of DM (querying, models, validations, etc).
