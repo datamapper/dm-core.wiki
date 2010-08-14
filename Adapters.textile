@@ -23,7 +23,8 @@ h2. Community provided adapters
 
 table{border:1px solid black}.
 |_. name |_. compatible versions |_. description |
-|"dm-datastore_adapter":http://github.com/genki/dm-datastore-adapter/             | unknown | This is a DataMapper adapter to DataStore of Google App Engine. |
+|"appengine-jruby":http://code.google.com/p/appengine-jruby/                      | >=0.10.0 |  Currently it supports all of DataMapper's built in types. Support for transactions, entity groups, and more types are in progress. |
+|"dm-datastore_adapter":http://github.com/genki/dm-datastore-adapter/             | 0.9 | This is a DataMapper adapter to DataStore of Google App Engine. |
 |"dm-sphinx-adapter":http://github.com/shanna/dm-sphinx-adapter/                  | unknown | A Sphinx DataMapper adapter.  |
 |"dm-redis-adapter":http://github.com/whoahbot/dm-redis-adapter/                  | unknown | A DataMapper adapter for redis  |
 |"dm-adapter-simpledb":http://github.com/jeremyboles/dm-adapter-simpledb/         | unknown | A DataMapper adapter for SimpleDB  |
@@ -43,3 +44,4 @@ table{border:1px solid black}.
 |"dm-gdata-adapter":http://github.com/solnic/dm-gdata-adapters/                   | unknown | A set of DataMapper adapters for Google Data API   |
 |"dm-tokyo-cabinet-adapter":http://github.com/deepfryed/dm-tokyo-cabinet-adapter/ | unknown | DataMapper Tokyo Cabinet TDB (table store) Adapter.  edit    |
 |"dm-ldap-adapter":http://github.com/irjudson/dm-ldap-adapter/                    | unknown | New style LDAP Adapter for Datamapper   |
+|"dm-salesforce":http://github.com/halorgium/dm-salesforce/                       | unknown | New style LDAP Adapter for Datamapper   |
