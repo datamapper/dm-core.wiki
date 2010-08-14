@@ -1,0 +1,5 @@
+Various things that need to be resolved to support IronRuby:
+
+* in Extlib: rewrite hooks implementation (no ObjectSpace#_id2ref in IronRuby).
+* in DO: port data_objects, shared specs to Bacon.
+* dm-core: port specs to Bacon.
