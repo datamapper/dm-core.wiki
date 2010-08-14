@@ -12,7 +12,7 @@ For a list of datamapper plugins, you can "search github":http://github.com/sear
 table{border:1px solid black}.
 |_. name |_. compatible versions |_. description |
 |"dm-accepts_nested_attributes":http://github.com/snusnu/dm-accepts_nested_attributes | >=0.9 | allows nested model assignment like activerecord |
-|"dm-is-awesome_set":http://github.com/snusnu/dm-is-awesome_set             | >=0.10.0 | A nested set for DataMapper that actually works |
+|"dm-is-awesome_set":http://github.com/snusnu/dm-is-awesome_set             | >=0.9 | A nested set for DataMapper that actually works |
 |"dm-is-cloneable":http://github.com/snusnu/dm-is-cloneable                 | >=0.9 | clone models with different persistable sets of attributes |
 |"dm-is-commentable":http://github.com/snusnu/dm-is-commentable             | >=0.9 | adds the ability to comment any model. |
 |"dm-is-configurable":http://github.com/solnic/dm-is-configurable             | >=0.10.0 | adds configuration to resources |
