@@ -15,3 +15,31 @@ The DataMapper API has been divided up into three categories: public, semi-publi
 All public and semipublic API code must include specs and be documented using the YARD documentation format.
 
 Anything that not part of the public and semipublic API should not be directly specced, since the public/semipublic specs should cover that code indirectly.  Code that cannot be reached through public/semi-public specs should be considered part of a "dead code path" and removed.
+
+h1. Spec Helper Methods
+
+There are some helper methods that define what adapters support different specs. The main helper method is #supported_by and takes a list of the supported adapters. If the specs are supported by all adapters, then supported_by :all should be used.
+
+It is important to note that all specs should be wrapped by a supported_by method. This allows the spec runner to run all the specs on each supported adapter. For an example of how this should be used, see spec/public/resource_spec.rb
+
+h1. Shared Specs
+
+We are making fairly heavy uses of shared specs between similar classes. For example, all the adapters should implement the same core API, and a shared spec is being created to fully exercise that API. The same goes for collections, one-to-many and many-to-many associations, which share mostly the same API, even though the implementations may differ.
+
+It is important after writing a spec to look at what you’ve written can be used to test other similar classes.
+
+h1. TODO
+
+If you wish to contribute to improving a specific class, please put your IRC handle below.
+
+h2. Public API
+
+| _.Class                                    | _.Doc/Spec   | _.Done (%) | _.Status                       |
+| DataMapper::Association                    | dph dbussink | 100        | Complete                       |
+| DataMapper::Association::ManyToMany::Proxy | dkubb        | 30         | Started                        |
+| DataMapper::Association::ManyToOne::Proxy  | dbussink     | 100        | Refactored Out                 |
+| DataMapper::Association::OneToMany::Proxy  | dkubb        | 90         | Needs docs                     |
+| DataMapper::Association::OneToOne::Proxy   | aq1018       | 30         | Started                        |
+| DataMapper::Collection                     | dkubb        | 90         | Needs Examples for each method |
+| DataMapper::Model                          | -            | 75         | -                              |
+| DataMapper::Resource                       | dbussink     | 80         | Needs YARD docs                |
