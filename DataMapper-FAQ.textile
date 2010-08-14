@@ -1,6 +1,12 @@
 h1. Front Matter
 
-Herein lies a list of commonly encountered questions, and perhaps even some answers.  The goal for this document is to set up a place for people to put questions that are often asked in #datamapper or on our mailing list.  Eventually this document will be used as source material for writing broader documentation for DataMapper, so your questions do matter!  Please add questions or answers as you can.
+Herein lies a list of commonly encountered questions, and perhaps even some answers.  This FAQ is intended as a landing page for questions, as well as a location where specific questions answered in #datamapper on freenode, or on the mailing list can be pulled in to be shaped into general answers to problems.  Questions and Answers as a result will remain in one of 3 states:
+
+* Unanswered questions.
+* Questions answered (either partially or fully) with links or conversations.
+* Questions answered with prose here in this document.
+
+Eventually this document will be used as source material for writing broader documentation for DataMapper, so your questions do matter!  Please add questions or answers as you can.
 
 h3. Q) Can you use dm-migrations together with `DataMapper.auto_migrate!` or `DataMapper.auto_upgrade!`?<hr>
 
