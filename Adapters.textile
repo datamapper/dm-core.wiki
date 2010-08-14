@@ -43,4 +43,4 @@ table{border:1px solid black}.
 |"dm-gdata-adapters":http://github.com/solnic/dm-gdata-adapters/                   | >=0.10.0 | A set of DataMapper adapters for Google Data API   |
 |"dm-tokyo-cabinet-adapter":http://github.com/deepfryed/dm-tokyo-cabinet-adapter/ | unknown | DataMapper Tokyo Cabinet TDB (table store) Adapter.  edit    |
 |"dm-ldap-adapter":http://github.com/irjudson/dm-ldap-adapter/                    | unknown | New style LDAP Adapter for Datamapper   |
-|"dm-salesforce":http://github.com/halorgium/dm-salesforce/                       | unknown | New style LDAP Adapter for Datamapper   |
+|"dm-salesforce":http://github.com/halorgium/dm-salesforce/                       | unknown | SalesForce Adapter  |
