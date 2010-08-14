@@ -61,7 +61,7 @@ table{border:1px solid black}.
 |"dm-presenter":http://github.com/nmerouze/dm-presenter/                    | unknown | Adds presenters to DataMapper.   |
 |"dm-spec":http://github.com/botanicus/dm-spec/                             | unknown | RSpec matchers for DataMapper.   |
 |"dm-fasten-the-seatbelt":http://github.com/maxime/dm-fasten-the-seat-belt/ | unknown | Provides image and file upload storage capabilities as well as image processing   |
-|"dm-ambition":http://github.com/dkubb/dm-ambition/                         | unknown | Ambition inspired API for DataMapper   |
+|"dm-ambition":http://github.com/dkubb/dm-ambition/                         | >=0.10 | Ambition inspired API for DataMapper   |
 |"dm-geokit":http://github.com/foysavas/dm-geokit/                          | unknown | Geokit for DataMapper   |
 |"pagify":http://github.com/godfat/pagify/                                  | unknown | Pagination tools for plain Ruby, DataMapper, ActiveRecord, and other ORM.   |
 |"dm-ys":http://github.com/maiha/dm-ys/                                     | unknown | Uses html table as its schema and data powerfully like YunkerStar   |
