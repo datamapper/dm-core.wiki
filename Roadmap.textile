@@ -8,23 +8,33 @@ The 0.10.0 series will likely be the last before the 1.0 release (no release dat
 
 Here are some of the planned features:
 
-* Updated Identity Map to use Moneta API, and provide a way to specify a custom IM per-model
-** Move DO adapters into dm-more as dm-mysql-adapter, dm-postgres-adapter and dm-sqlite3-adapter
-** Move lib/dm-core/migrations.rb into dm-migrations
+h3. Identity Map
 
+* Updated Identity Map to use Moneta API
+* Provide a way to specify a custom IM per-model
+
+h3. RDBMS Decoupling
+
+* Move DO adapters into dm-more as dm-mysql-adapter, dm-postgres-adapter and dm-sqlite3-adapter
+* Move lib/dm-core/migrations.rb into dm-migrations
 * Move lib/dm-core/transaction.rb into dm-transaction
 
-* Move Paranoid types out into dm-types
+h3. Property
 
+* Move Paranoid types out into dm-types
 * Unify Property and Type
 ** Create one DM::Property subclass for each primitive: "Gist":https://gist.github.com/5a99710131190c128f6e
 ** Move type specific code from DM::Property into subclasses
 ** Move type specific options to subclasses
-*** Throw exceptions when wrong option used, like :size in a String object.
+** Throw exceptions when wrong option used, like :size in a String object.
 ** Update dm-types to inherit from DM::Property
+
+h3. Validations
 
 * Update dm-validations to add validations when has 1..3 used to ensure the minimal/maximal number of children is present.
 ** Should also work for has 1, has 1..n, etc
+
+h3. Embedded Value
 
 * Added EmbeddedValue with the same API as DM::Model, eg:
 
