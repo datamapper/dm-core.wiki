@@ -10,14 +10,20 @@ h4. Cassandra Adapter
 
 h4. Hadoop interfaces
 
-There's a lot of possibilities for providing DM with a way to interact with the Hadoop ecosystem.  At the very least it should be possible to write a HBase (Hadoop's BigTable equivalent) adapter for DM (either through Hadoop's Ruby bindings, or via JRuby w/ Hadoop's native interface).
+There's a lot of possibilities for providing DM with a way to interact with the "Hadoop":http://hadoop.apache.org/ ecosystem.  At the very least it should be possible to write a "HBase":http://hadoop.apache.org/hbase/ (Hadoop's BigTable equivalent) adapter for DM (either through Hadoop's Ruby bindings, or via JRuby w/ Hadoop's native interface).  Also "Hive":http://hadoop.apache.org/hive/ is worth looking into.
 
 h2. Query Front Ends
 
 h4. dm-sugar-glider
 
-dm-sugar-glider is a prototype of an alternative block-based query syntax for DataMapper that would expose and/or functionality to end users (something DM is capable of internally).
+"dm-sugar-glider":http://github.com/knowtheory/dm-sugar-glider is a prototype of an alternative block-based query syntax for DataMapper that would expose and/or functionality to end users (something DM is capable of internally).
 
 h2. Query Internals
 
 h4. Veritas
+
+"Veritas":http://github.com/dkubb/veritas is an effort to build a "Relational Algebra":http://en.wikipedia.org/wiki/Relational_Algebra system for DataMapper, which may eventually provide a common querying and data processing capabilities across relational and non-relational datastores.
+
+h2. DataObjects
+
+h4. ActiveRecord integration
