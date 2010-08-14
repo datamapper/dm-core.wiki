@@ -143,6 +143,8 @@ h2. dm-oracle-adapter
 | 1.8.7 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 | 1.9.1 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 
+NOTE: this currently fails when the oracle dependency is not satisfied.
+
 h2. dm-postgres-adapter
 
 || in_memory | yaml | sqlite | mysql | postgres |
