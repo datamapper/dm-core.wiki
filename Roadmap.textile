@@ -52,24 +52,33 @@ Example Code:
 
 <pre>
 <code>
-  class Address
-    include DataMapper::EmbeddedValue
 
-    property :street,      String
-    property :location,    String
-    property :subdivision, String
-    property :postal_code, String
-    property :country,     String
-  end
+class Address
+  include DataMapper::EmbeddedValue
 
-  class User
-    include DataMapper::Resource
+  property :street,      String
+  property :location,    String
+  property :subdivision, String
+  property :postal_code, String
 
-    property :id,      Serial
-    property :name,    String
+  belongs_to :country
+end
 
-    has 1, :address, Address
-  end
+class User
+  include DataMapper::Resource
+
+  property :id,   Serial
+  property :name, String
+
+  has 1, :address, Address
+end
+
+class Country
+  include DataMapper::Resource
+
+  property :id,   Integer, :key => true
+  property :name, String
+end
 </code>
 </pre>
 
