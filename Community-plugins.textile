@@ -43,7 +43,6 @@ table{border:1px solid black}.
 |"dm-is-taggable":http://github.com/maxime/dm-is-taggable/                  | unknown | Provides tagging support to DataMapper resources.   |
 |"dm-property-manager":http://github.com/coryodaniel/dm-property-manager/   | unknown | Manages properties between two models   |
 |"dm-slug":http://github.com/carpeliam/dm-slug/                             | unknown | Manages your slug so you don't have to.   |
-|"dm-service":http://github.com/BrianTheCoder/dm-service/                   | unknown | Normalize data from api calls to your local datamapper model. Maybe add caching later   |
 |"dm-mirror":http://github.com/postmodern/dm-mirror/                        | unknown | Mirror data between systems in real-time.   |
 |"dm-gitdb":http://github.com/sunfmin/dm-gitdb/                             | unknown | Add git feature to database   |
 |"dm-is-formattable":http://github.com/solnic/dm-is-formattable/            | unknown | Description missing  |
