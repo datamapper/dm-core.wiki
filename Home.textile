@@ -1,1 +1,1 @@
-Welcome to the dm-core wiki!
+Welcome to the dm-core wiki! These pages are primarily for contributors. User documentation can be found at "DataMapper.org.":http://datamapper.org
