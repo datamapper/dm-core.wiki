@@ -35,7 +35,7 @@ If you wish to contribute to improving a specific class, please put your IRC han
 h2. Public API
 
 |_.Class|_.Doc/Spec|_.Done(%)|_.Status|
-|DataMapper::Association|"dph":http://github.com/dph,"dbussink":http://github.com/dbussink|100|Complete|
+|DataMapper::Association|"dph":http://github.com/dph "dbussink":http://github.com/dbussink|100|Complete|
 |DataMapper::Association::ManyToMany|"dkubb":http://github.com/dkubb|30|Started|
 |DataMapper::Association::ManyToOne|"dbussink":http://github.com/dbussink|100|RefactoredOut|
 |DataMapper::Association::OneToMany|"dkubb":http://github.com/dkubb|90|Needsdocs|
