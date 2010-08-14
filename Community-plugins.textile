@@ -75,3 +75,4 @@ table{border:1px solid black}.
 |"dm-is-select":http://github.com/kematzy/dm-is-select/                     | >=0.10.0 (next) | DM plugin that makes getting the &lt;select&gt; options from a Model easier     |
 |"dm-is-self_referential":http://github.com/snusnu/dm-is-self_referential/  | >=0.10.0 | Allows declarative specification of self referential m:m relationships     |
 |"dm-trimmer":http://github.com/harukizaemon/dm-trimmer/  | >=0.10.0 | Removes leading and trailing blanks from property values. |
+|"dm-predefined":http://github.com/postmodern/dm-predefined/  | >=0.10.0 | A DataMapper plugin for adding predefined resources to Models. |
