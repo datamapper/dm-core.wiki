@@ -63,7 +63,7 @@ table{border:1px solid black}.
 |"dm-fasten-the-seatbelt":http://github.com/maxime/dm-fasten-the-seat-belt/ | unknown | Provides image and file upload storage capabilities as well as image processing   |
 |"dm-ambition":http://github.com/dkubb/dm-ambition/                         | >=0.10 | Ambition inspired API for DataMapper   |
 |"dm-geokit":http://github.com/foysavas/dm-geokit/                          | unknown | Geokit for DataMapper   |
-|"pagify":http://github.com/godfat/pagify/                                  | unknown | Pagination tools for plain Ruby, DataMapper, ActiveRecord, and other ORM.   |
+|"pagify":http://github.com/godfat/pagify/                                  | >=0.9.9 | Pagination tools for plain Ruby, DataMapper, ActiveRecord, and other ORM.   |
 |"dm-ys":http://github.com/maiha/dm-ys/                                     | unknown | Uses html table as its schema and data powerfully like YunkerStar   |
 |"have-code":http://github.com/bkerley/have-code/                           | unknown | Friendly tinyurl-style slugs for your activerecord and datamapper objects   |
 |"dm-acts_as_constant":http://github.com/tflynn/dm-acts_as_constant/        | unknown | Version of ActsAsConstant gem for DataMapper (0.9.x)   |
