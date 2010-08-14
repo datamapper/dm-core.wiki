@@ -12,7 +12,7 @@ additional adapters are in dm-more, (couchdb, rest, imap, file, saleforce...)
 
 *Creating a Model (with properties)*
 
-bq. 
+bc. 
 class Zoo
   include DataMapper::Resource
   property :id, Serial
@@ -149,7 +149,7 @@ DataMapper.repository(:external) do...end
 Association: has n, :things, :repository => repository(:external)
 Finder: Thing.all(:repository => repository(:external))
 
-bq. 
+bc. 
 DataMapper.setup(:colors_db,  "sqlite3:path/to/colors.db")
 class Color
        include DataMapper::Resource
