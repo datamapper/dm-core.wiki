@@ -37,7 +37,7 @@ h3. Q) "Can i set a model to create/insert only?":#create_only
 
 -----
 
-h3. Q) "I'm trying to set a `has n, :bars, :through => :bazes` relationship for my class Foo, but DM says it can't find model 'BarFoo' when i auto_migrate!":#has_n_through_model_missing
+h3. Q) "I'm trying to set a relationship has n, :bars, :through => :bazes for my class Foo, but DM says it can't find model 'BarFoo' when i auto_migrate!":#has_n_through_model_missing
 
 A) Foo has to have a relationship declared with Baz before you can have a relationship through it.
 
