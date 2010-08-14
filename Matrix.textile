@@ -290,6 +290,8 @@ h2. dm-validations
 | jruby 1.5 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | rubinius 1.0 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 
+NOTE: A bug in Rubinius prevents the specs from passing. A class object changes from a class into something else inside DM::Property#initialize.
+
 h2. dm-yaml-adapter
 
 || in_memory | yaml | sqlite | mysql | postgres |
