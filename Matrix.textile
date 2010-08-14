@@ -2,7 +2,7 @@ h1. Test results for DataMapper gems
 
 h2. dm-active_model
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
@@ -11,7 +11,7 @@ h2. dm-active_model
 
 h2. dm-adjust
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
@@ -20,7 +20,7 @@ h2. dm-adjust
 
 h2. dm-aggregates
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:red}fail% | %{color:red}fail% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:red}fail% | %{color:red}fail% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:red}fail% | %{color:red}fail% |
@@ -29,7 +29,7 @@ h2. dm-aggregates
 
 h2. dm-ar-finders
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
@@ -38,7 +38,7 @@ h2. dm-ar-finders
 
 h2. dm-cli
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
@@ -47,7 +47,7 @@ h2. dm-cli
 
 h2. dm-constraints
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:red}fail% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:red}fail% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:red}fail% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
@@ -56,7 +56,7 @@ h2. dm-constraints
 
 h2. dm-core
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
@@ -65,7 +65,7 @@ h2. dm-core
 
 h2. dm-do-adapter
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 | 1.8.7 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 | 1.9.1 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
@@ -74,7 +74,7 @@ h2. dm-do-adapter
 
 h2. dm-is-list
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:red}fail% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:red}fail% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:red}fail% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
@@ -83,7 +83,7 @@ h2. dm-is-list
 
 h2. dm-is-nested_set
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:green}pass% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
@@ -92,7 +92,7 @@ h2. dm-is-nested_set
 
 h2. dm-is-remixable
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
@@ -101,7 +101,7 @@ h2. dm-is-remixable
 
 h2. dm-is-searchable
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
@@ -110,7 +110,7 @@ h2. dm-is-searchable
 
 h2. dm-is-state_machine
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
@@ -119,7 +119,7 @@ h2. dm-is-state_machine
 
 h2. dm-is-tree
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
@@ -128,7 +128,7 @@ h2. dm-is-tree
 
 h2. dm-is-versioned
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:red}fail% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:red}fail% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
@@ -137,7 +137,7 @@ h2. dm-is-versioned
 
 h2. dm-migrations
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:red}fail% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:red}fail% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:red}fail% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
@@ -146,7 +146,7 @@ h2. dm-migrations
 
 h2. dm-mysql-adapter
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 | 1.8.7 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 | 1.9.1 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
@@ -155,7 +155,7 @@ h2. dm-mysql-adapter
 
 h2. dm-observer
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
@@ -164,7 +164,7 @@ h2. dm-observer
 
 h2. dm-oracle-adapter
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 | 1.8.7 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 | 1.9.1 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
@@ -173,7 +173,7 @@ h2. dm-oracle-adapter
 
 h2. dm-postgres-adapter
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
@@ -182,7 +182,7 @@ h2. dm-postgres-adapter
 
 h2. dm-rails
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 | 1.8.7 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 | 1.9.1 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
@@ -191,7 +191,7 @@ h2. dm-rails
 
 h2. dm-serializer
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 | 1.8.7 | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
@@ -200,7 +200,7 @@ h2. dm-serializer
 
 h2. dm-sqlite-adapter
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
@@ -209,7 +209,7 @@ h2. dm-sqlite-adapter
 
 h2. dm-sqlserver-adapter
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 | 1.8.7 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 | 1.9.1 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
@@ -218,7 +218,7 @@ h2. dm-sqlserver-adapter
 
 h2. dm-sweatshop
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:green}pass% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 | 1.9.1 | %{color:green}pass% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
@@ -227,7 +227,7 @@ h2. dm-sweatshop
 
 h2. dm-tags
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 | 1.8.7 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 | 1.9.1 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
@@ -236,7 +236,7 @@ h2. dm-tags
 
 h2. dm-timestamps
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
@@ -245,7 +245,7 @@ h2. dm-timestamps
 
 h2. dm-transactions
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:red}fail% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:red}fail% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:red}fail% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
@@ -254,7 +254,7 @@ h2. dm-transactions
 
 h2. dm-types
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
@@ -263,7 +263,7 @@ h2. dm-types
 
 h2. dm-validations
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:red}fail% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:red}fail% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:red}fail% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
@@ -272,7 +272,7 @@ h2. dm-validations
 
 h2. dm-yaml-adapter
 
-| ruby | in_memory | yaml | sqlite | mysql | postgres |
+|| in_memory | yaml | sqlite | mysql | postgres |
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
