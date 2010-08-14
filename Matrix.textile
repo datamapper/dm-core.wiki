@@ -287,7 +287,7 @@ h2. dm-validations
 | 1.8.6 | %{color:green}pass% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| jruby 1.5 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| jruby 1.5 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 | rubinius 1.0 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 
 NOTE: A bug in Rubinius prevents the specs from passing. A class object changes from a class into something else inside DM::Property#initialize.
