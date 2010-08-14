@@ -4,6 +4,10 @@ h2. Adapters
 
 h4. Adapter testing and cleanup
 
+h4. SQL Server Adapter
+
+Version of SQL Server adapter for MRI (1.8.6/7) / 1.9
+
 h4. MongoDB Adapter
 
 Someone should check if solnic needs any assistance with his "MongoDB Adapter":http://github.com/solnic/dm-mongo-adapter !
