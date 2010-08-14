@@ -51,6 +51,7 @@ h3. Embedded Value
 
 * Add EmbeddedValue (EV) with the same API as DM::Model
 * Update dm-validations to work with an EV.
+* This concept comes from PoEAA, and is called the "Embedded Value Pattern":http://martinfowler.com/eaaCatalog/embeddedValue.html
 
 Example Code:
 
