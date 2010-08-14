@@ -4,7 +4,7 @@ DataMapper development is community driven, and priority is based on contributor
 
 h2. Contributors Needed
 
-Please review some of the features below, and if you are interested in helping with them, please contact "dkubb":http://github.com/dkubb on github ("Dan Kubb":mailto:dan.kubb@gmail.com) or via irc in "#datamapper":irc://freenode.net:6667/datamapper or "#dm-hacking":irc://freenode.net:6667/dm-hacking.  More information is coming, and each feature name will be hyperlinked to a document containing more information and any open questions.
+Please review some of the features below, and if you are interested in helping with them, please contact "dkubb":http://github.com/dkubb ("Dan Kubb":mailto:dan.kubb@gmail.com) in irc within "#datamapper":irc://freenode.net:6667/datamapper.  More information is coming, and each feature name will be hyperlinked to a document containing more information and any open questions.
 
 h2. 0.10.x series
 
