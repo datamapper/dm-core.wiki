@@ -2,6 +2,10 @@ h2. Purpose of this page
 
 DataMapper development is community driven, and priority is based on contributor need. This page lists the things the contributors are interested in seeing in DataMapper prior to 1.0
 
+h2. Contributors Needed
+
+Please review some of the features below, and if you are interested in helping with them, please contact "dkubb":http://github.com/dkubb on github (Dan Kubb) or via irc in #datamapper or #dm-hacking.  More information is coming, and each feature name will be hyperlinked to a document containing more information and any open questions.
+
 h2. 0.10.x series
 
 The 0.10.0 series will likely be the last before the 1.0 release (on or before RailsConf 2010).
