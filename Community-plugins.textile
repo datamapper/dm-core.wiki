@@ -85,4 +85,4 @@ table{border:1px solid black}.
 h2. Compatible libraries
 
 |_. name |_. compatible versions |_. description |
-|"will_paginate":http://github.com/mislav/will_paginate/tree/agnostic | >=3.0.pre | pagination |
+|"will_paginate":http://github.com/mislav/will_paginate/tree/agnostic | >=3.0.pre | Adaptive pagination plugin for web frameworks and other applications |
