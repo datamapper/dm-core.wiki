@@ -182,7 +182,7 @@ h2. dm-sqlserver-adapter
 | 1.8.7 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 | 1.9.1 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 
-NOTE: The do_sqlserver driver only supports JRuby, so this will never be all-green because the dependencies cannot be satisfied for MRI.
+NOTE: this currently fails when the sql server dependency is not satisfied.
 
 h2. dm-sweatshop
 
