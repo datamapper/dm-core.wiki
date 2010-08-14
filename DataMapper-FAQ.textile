@@ -1,0 +1,7 @@
+h1. Front Matter
+
+Herein lies a list of commonly encountered questions, and perhaps even some answers.  The goal for this document is to set up a place for people to put questions that are often asked in #datamapper or on our mailing list.  Eventually this document will be used as source material for writing broader documentation for DataMapper, so your questions do matter!  Please add questions or answers as you can.
+
+h3. Q) Can you use dm-migrations together with `DataMapper.auto_migrate!` or `DataMapper.auto_upgrade!`?<hr>
+
+h4. A) Yes! "you can.":http://irclogger.com/datamapper/2010-04-30#1272668299
