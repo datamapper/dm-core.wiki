@@ -2,15 +2,13 @@ h1. Test results for DataMapper gems
 
 NOTE: SQL Server and Oracle cannot be tested yet because we do not have systems with these DBs installed available.
 
-<GitHub::User name="DataMapper">
-
 h2. data_mapper
 
 || in_memory | yaml | sqlite | postgres | mysql |
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-active_model
 
@@ -18,7 +16,7 @@ h2. dm-active_model
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-adjust
 
@@ -26,7 +24,7 @@ h2. dm-adjust
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-aggregates
 
@@ -34,7 +32,7 @@ h2. dm-aggregates
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-ar-finders
 
@@ -42,7 +40,7 @@ h2. dm-ar-finders
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-cli
 
@@ -50,7 +48,7 @@ h2. dm-cli
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-constraints
 
@@ -58,7 +56,7 @@ h2. dm-constraints
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 
 h2. dm-core
 
@@ -66,7 +64,7 @@ h2. dm-core
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 
 h2. dm-do-adapter
 
@@ -74,7 +72,7 @@ h2. dm-do-adapter
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-is-list
 
@@ -82,7 +80,7 @@ h2. dm-is-list
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-is-nested_set
 
@@ -90,7 +88,7 @@ h2. dm-is-nested_set
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 
 h2. dm-is-remixable
 
@@ -98,7 +96,7 @@ h2. dm-is-remixable
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-is-searchable
 
@@ -106,7 +104,7 @@ h2. dm-is-searchable
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-is-state_machine
 
@@ -114,7 +112,7 @@ h2. dm-is-state_machine
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-is-tree
 
@@ -122,7 +120,7 @@ h2. dm-is-tree
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-is-versioned
 
@@ -130,7 +128,7 @@ h2. dm-is-versioned
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-migrations
 
@@ -138,7 +136,7 @@ h2. dm-migrations
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-mysql-adapter
 
@@ -146,7 +144,7 @@ h2. dm-mysql-adapter
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-observer
 
@@ -154,7 +152,7 @@ h2. dm-observer
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-oracle-adapter
 
@@ -162,7 +160,7 @@ h2. dm-oracle-adapter
 | 1.8.6 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 | 1.8.7 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 | 1.9.1 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
-| rbx | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
+| rubinius | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 
 h2. dm-postgres-adapter
 
@@ -170,7 +168,7 @@ h2. dm-postgres-adapter
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-rails
 
@@ -178,7 +176,7 @@ h2. dm-rails
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-serializer
 
@@ -186,7 +184,7 @@ h2. dm-serializer
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-sqlite-adapter
 
@@ -194,7 +192,7 @@ h2. dm-sqlite-adapter
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-sqlserver-adapter
 
@@ -202,7 +200,7 @@ h2. dm-sqlserver-adapter
 | 1.8.6 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 | 1.8.7 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 | 1.9.1 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
-| rbx | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
+| rubinius | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 
 h2. dm-sweatshop
 
@@ -210,7 +208,7 @@ h2. dm-sweatshop
 | 1.8.6 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-tags
 
@@ -218,7 +216,7 @@ h2. dm-tags
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-timestamps
 
@@ -226,7 +224,7 @@ h2. dm-timestamps
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-transactions
 
@@ -234,7 +232,7 @@ h2. dm-transactions
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-types
 
@@ -242,7 +240,7 @@ h2. dm-types
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
 | 1.9.1 | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% | %{color:red}fail% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-validations
 
@@ -250,7 +248,7 @@ h2. dm-validations
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 
 h2. dm-yaml-adapter
 
@@ -258,4 +256,4 @@ h2. dm-yaml-adapter
 | 1.8.6 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-| rbx | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
+| rubinius | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
