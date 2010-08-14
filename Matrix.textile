@@ -7,9 +7,6 @@ h2. NOTES:
   thing with running dm-transactions with the yaml or in-memory adapter.
   The specs should skip runnung under *all* configurations except those
   that are valid.
-* Investigate why some specs fail for all versions of ruby, but seemingly
-  pass for JRuby and/or Rubinius. In general if they fail in MRI then the
-  others should fail.
 * When there is one failure for a random config, re-run the specs for it
   and see if it can be reproduced. It might just be a one-time error.
 * Some failures, like for dm-aggregates, have to do with things we need
@@ -229,8 +226,6 @@ h2. dm-validations
 | 1.8.6 | %{color:green}pass% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.8.7 | %{color:green}pass% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
 | 1.9.1 | %{color:green}pass% | %{color:red}fail% | %{color:green}pass% | %{color:green}pass% | %{color:green}pass% |
-
-NOTE: A bug in Rubinius prevents the specs from passing. A class object changes from a class into something else inside DM::Property#initialize.
 
 h2. dm-yaml-adapter
 
