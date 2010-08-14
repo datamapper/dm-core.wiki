@@ -31,7 +31,6 @@ table{border:1px solid black}.
 |"dm-machinist":http://github.com/snepo/dm-machinist/                       | unknown | Machinist for DataMapper   |
 |"dm-semantic":http://github.com/pius/dm-semantic/                          | unknown | Enable Semantic Web goodness for DataMapper models.   |
 |"openid_dm_store":http://github.com/meekish/openid_dm_store/               | unknown | Add a DataMapper store to ruby-openid   |
-|"dm-forms":http://github.com/visionmedia/dm-forms/                         | unknown | Framework agnostic DataMapper model form generation   |
 |"dm-is-slugged":http://github.com/lholden/dm-is-slugged/                   | unknown | A simple DataMapper plugin to provide SEO friendly slugs.   |
 |"dm-searchable":http://github.com/dbussink/dm-searchable/                  | unknown | Very simple searching in multiple columns within a Datamapper::Resource   |
 |"dm-filters":http://github.com/assembly/dm-filters/                        | unknown | Use filters on select queries in your models. Good for access or permissions rules.   |
