@@ -23,7 +23,7 @@ h2. Community provided adapters
 
 table{border:1px solid black}.
 |_. name |_. compatible versions |_. description |
-|"appengine-jruby":http://code.google.com/p/appengine-jruby/                      | >=0.10.0 |  Currently it supports all of DataMapper's built in types. Support for transactions, entity groups, and more types are in progress. |
+|"dm-appengine":http://code.google.com/p/appengine-jruby/                      | >=0.10.0 |  Currently it supports all of DataMapper's built in types. Support for transactions, entity groups, and more types are in progress. |
 |"dm-datastore_adapter":http://github.com/genki/dm-datastore-adapter/             | 0.9 | This is a DataMapper adapter to DataStore of Google App Engine. |
 |"dm-sphinx-adapter":http://github.com/shanna/dm-sphinx-adapter/                  | unknown | A Sphinx DataMapper adapter.  |
 |"dm-redis-adapter":http://github.com/whoahbot/dm-redis-adapter/                  | unknown | A DataMapper adapter for redis  |
