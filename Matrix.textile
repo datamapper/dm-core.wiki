@@ -1,6 +1,9 @@
 h1. Test results for DataMapper gems 
 
-NOTE: SQL Server and Oracle cannot be tested yet because we do not have systems with these DBs installed available.
+NOTES:
+
+* SQL Server and Oracle cannot be tested yet because we do not have systems with these DBs installed available.
+* Ferret does not run on anything other than 1.8.6 and 1.8.7, so other platforms will show failures.
 
 h2. data_mapper
 
