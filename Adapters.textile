@@ -1,23 +1,11 @@
 h2. Builtin adapters
 
-For a list of datamapper adapters, you can "search github":http://github.com/search?type=Repositories&language=rb&q=dm+adapter&repo=&langOverride=&x=0&y=0&start_value=1 for a list of repositories containing "dm adapter" in their name or description.
+None - install your adapter with:
 
-h3. Adapters that ship with dm-core
+gem install dm-sqlite-adapter
 
-table{border:1px solid black}.
-|_. name |_. compatible versions |
-|"in_memory_adapter":http://github.com/datamapper/dm-core/  | >=0.9 |
-|"mysql_adapter":http://github.com/datamapper/dm-core/      | >=0.9 |
-|"postgres_adapter":http://github.com/datamapper/dm-core/   | >=0.9 |
-|"sqlite3_adapter":http://github.com/datamapper/dm-core/    | >=0.9 |
-|"yaml_adapter":http://github.com/datamapper/dm-core/       | >=0.10.0 |
-
-h3. Adapters that ship with dm-more
-
-table{border:1px solid black}.
-|_. name |_. compatible versions |
-|"dm-ferret_adapter":http://github.com/datamapper/dm-more/tree/next | >=0.9 |
-|"dm-rest_adapter":http://github.com/datamapper/dm-more/tree/next   | >=0.9 |
+If you are planning on using DataMapper with a database, install a database driver from the DataObjects project.
+Others include dm-sqlite-adapter, dm-postgres-adapter, dm-mysql-adapter, dm-yaml-adapter, dm-in-memory-adapter, dm-ferret-adapter, dm-rest-adapter
 
 h2. Community provided adapters
 
