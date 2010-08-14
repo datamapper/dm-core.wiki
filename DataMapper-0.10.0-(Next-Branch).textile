@@ -34,7 +34,7 @@ If you wish to contribute to improving a specific class, please put your IRC han
 
 h2. Public API
 
-| _.Class                                    | _.Doc/Spec   | _.Done (%) | _.Status                       |
+|_.Class                                     |_.Doc/Spec    |_.Done (%)  |_.Status                        |
 | DataMapper::Association                    | dph dbussink | 100        | Complete                       |
 | DataMapper::Association::ManyToMany::Proxy | dkubb        | 30         | Started                        |
 | DataMapper::Association::ManyToOne::Proxy  | dbussink     | 100        | Refactored Out                 |
