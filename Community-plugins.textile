@@ -72,3 +72,4 @@ table{border:1px solid black}.
 |"state_machine":http://github.com/pluginaweek/state_machine                | unknown | Adds support for creating state machines for attributes on any Ruby class  edit      |
 |"database_cleaner":http://github.com/bmabey/database_cleaner/                | unknown | Strategies for cleaning databases in Ruby. Can be used to ensure a clean state for testing.      |
 |"dm-is-published":http://github.com/kematzy/dm-is-published/                | >=0.10.0 (next) | DM plugin that provides an easy way to add different states to your models. [ live, draft, held ]     |
+|"dm-is-select":http://github.com/kematzy/dm-is-select/                | >=0.10.0 (next) | DM plugin that makes getting the &lt;select&gt; options from a Model easier     |
