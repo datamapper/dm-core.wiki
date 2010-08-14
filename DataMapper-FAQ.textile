@@ -30,6 +30,7 @@ Building.all("floors.rooms.square_footage.gt"=>1000)
 h3. Q) "Can i set a model class to read only?":#read_only
 
 There's at least the "dm-is-read_only":http://github.com/postmodern/dm-is-read_only plugin by "postmodern":http://github.com/postmodern
+
 ----
 
 h3. Q) "Can i set a model to create/insert only?":#create_only
