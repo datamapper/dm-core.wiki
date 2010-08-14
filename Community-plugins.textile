@@ -77,3 +77,5 @@ table{border:1px solid black}.
 |"dm-predefined":http://github.com/postmodern/dm-predefined/  | >=0.10.0 | A DataMapper plugin for adding predefined resources to Models. |
 | "dm-pagination":http://github.com/visionmedia/dm-pagination | >=0.10.0 |  Feature rich pagination and flexible html rendering plugin |
 | "dm-lock":http://github.com/visionmedia/dm-lock | >=0.10.0 | Locking utilities plugin, optimistic locking etc |
+| "dm-imap-adapter":http://github.com/myobie/dm-imap-adapter | >= 0.10.1 | IMAP |
+| "dm-json-search":http://github.com/myobie/dm-json-search | > 0.10.1 | Search your models with a json serialization of a query. Great for complex search forms and saving searches in the db. |
