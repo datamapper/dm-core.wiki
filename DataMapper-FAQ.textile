@@ -27,8 +27,8 @@ Building.all("floors.rooms.square_footage.gt"=>1000)
 
 ----
 
-h3. Q) Can i set a model class to read only?
+h3. Q) "Can i set a model class to read only?":#read_only
 
 ----
 
-h3. Q) Can i set a model to create/insert only?
+h3. Q) "Can i set a model to create/insert only?":#create_only
