@@ -1,0 +1,23 @@
+This is intended as a curated list of ideas for Ruby Summer of Code projects.  The goal is to put together a list of topics and areas where work could be done to improve DataMapper to be more useful to the Ruby world at large.  Please contribute whatever suggestion you like, but remember that projects have a finite duration!
+
+h2. Adapters
+
+h4. Adapter testing and cleanup
+
+h4. MongoDB Adapter
+
+h4. Cassandra Adapter
+
+h4. Hadoop interfaces
+
+There's a lot of possibilities for providing DM with a way to interact with the Hadoop ecosystem.  At the very least it should be possible to write a HBase (Hadoop's BigTable equivalent) adapter for DM (either through Hadoop's Ruby bindings, or via JRuby w/ Hadoop's native interface).
+
+h2. Query Front Ends
+
+h4. dm-sugar-glider
+
+dm-sugar-glider is a prototype of an alternative block-based query syntax for DataMapper that would expose and/or functionality to end users (something DM is capable of internally).
+
+h2. Query Internals
+
+h4. Veritas
