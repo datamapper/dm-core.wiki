@@ -29,3 +29,9 @@ h4. Veritas
 h2. DataObjects
 
 h4. ActiveRecord integration
+
+h2. dm-more
+
+h4. dm-aggregates
+
+We should figure out what sorts of additional data aggregation or analysis functions would be useful, particularly regarding statistical analysis.
