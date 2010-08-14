@@ -16,8 +16,6 @@ Here are some of the planned features:
 
 * Pluggable identity map. Why not have IM that can use any store Moneta supports, like Memcached, Tokyo Tyrant or Redis?
 
-* SEL will be brought back, this time implemented properly
-
 * Add min/max options to numeric properties to indicate the minimum and maximum value allowed.
 ** Deprecate the :size option since it really has no application besides integer display size, which can be derived from the min/max.
 
@@ -45,9 +43,6 @@ Here are some of the planned features:
 
 * Move lib/dm-core/transaction.rb into dm-transaction
 
-* Convert DataMapper::Logger to inherit from Extlib::Logger
-** Remove Merb specific code from Extlib::Logger
-
 * Move Paranoid types out into dm-types
 
 * Unify Property and Type
@@ -65,8 +60,6 @@ Here are some of the planned features:
 ** Should also work for has 1, has 1..n, etc
 
 * Allow :order => nil to be specified in Model#all and Collection#all and would result in the storage engine not ordering the results at all.
-
-* Allow default order to be set for a Model
 
 * Added EmbeddedValue with the same API as DM::Model, eg:
 
