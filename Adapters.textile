@@ -33,7 +33,7 @@ table{border:1px solid black}.
 |"dm-adapter-simpledb":http://github.com/jeremyboles/dm-adapter-simpledb/         | unknown  | A DataMapper adapter for SimpleDB |
 |"dm-sphinx-adapter":http://github.com/shanna/dm-sphinx-adapter/                  | 0.9      | A Sphinx DataMapper adapter. |
 |"dm-ssbe-adapter":http://github.com/absperf/dm-ssbe-adapter/                     | unknown  | An adapter for the SystemShepherd flavor of REST |
-|"dm-tokyo-adapter":http://github.com/shanna/dm-tokyo-adapter/                    | >=0.10.0 | Tokyo Cabinet/Tyrant Table Store DataMapper Adapters |
+|"dm-tokyo-adapter":http://github.com/scrum8/dm-tokyo-adapter/                    | >=1.0.2 | Tokyo Cabinet/Tyrant Table Store DataMapper Adapters |
 |"dm-tokyo-cabinet-adapter":http://github.com/deepfryed/dm-tokyo-cabinet-adapter/ | unknown  | DataMapper Tokyo Cabinet TDB (table store) Adapter. |
 |"dm-tokyo-tyrant-adapter":http://github.com/paul/dm-tokyotyrant-adapter/         | >=0.10.0 | An adapter for the TokyoTyrant network interface on the TokyoCabinet database engine |
 |"dm-waztables-adapter":http://github.com/jpgarcia/dm-waztables-adapter/          | >=0.10.0 | Windows Azure Tables Adapter |
