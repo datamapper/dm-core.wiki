@@ -79,7 +79,7 @@ table{border:1px solid black}.
 | "dm-lock":http://github.com/visionmedia/dm-lock | >=0.10.0 | Locking utilities plugin, optimistic locking etc |
 | "dm-imap-adapter":http://github.com/myobie/dm-imap-adapter | >= 0.10.1 | IMAP |
 | "dm-json-search":http://github.com/myobie/dm-json-search | >= 0.10.1 | Search your models with a json serialization of a query. Great for complex search forms and saving searches in the db. |
-| "dm-is-friendly":http://github.com/RipTheJacker/dm-is-friendly | >= 1.0.2 | Self-referential friendship helper |
+| "dm-is-friendly":http://github.com/RipTheJacker/dm-is-friendly | >= 0.9 | Self-referential friendship helper |
 | "dm-money":http://github.com/shanna/dm-money | >= 0.10.0 | "BigMoney":http://github.com/shanna/big_money backed properties. |
 |"dm-actionstamps":http://github.com/kematzy/dm-actionstamps/               | >=0.10.2  | Like dm-timestamps, but for tracking User, Client, ModelName create/update actions  |
 
