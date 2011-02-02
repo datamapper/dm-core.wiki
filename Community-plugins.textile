@@ -57,7 +57,6 @@ table{border:1px solid black}.
 |"dm-mysql":http://github.com/neovintage/dm-mysql/                          | unknown | Extension for extra MySQL Options   |
 |"dm-optlock":http://github.com/moser/dm-optlock/                           | unknown | Adds optimistic locking.   |
 |"dm-templates":http://github.com/jeroenvandijk/dm_templates/               | unknown | Templates for dm_scaffold   |
-|"dm-presenter":http://github.com/nmerouze/dm-presenter/                    | unknown | Adds presenters to DataMapper.   |
 |"dm-spec":http://github.com/botanicus/dm-spec/                             | unknown | RSpec matchers for DataMapper.   |
 |"dm-fasten-the-seatbelt":http://github.com/maxime/dm-fasten-the-seat-belt/ | unknown | Provides image and file upload storage capabilities as well as image processing   |
 |"dm-ambition":http://github.com/dkubb/dm-ambition/                         | >=0.10 | Ambition inspired API for DataMapper   |
