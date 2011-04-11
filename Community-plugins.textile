@@ -37,6 +37,7 @@ table{border:1px solid black}.
 |"dm-audited":http://github.com/dbussink/dm-audited/                        | unknown | Auditing for DataMapper::Resource objects   |
 |"dm-fuzz":http://github.com/adammck/dm-fuzz/                               | unknown | Rich property types for DataMapper, with fancy string parsing   |
 |"dm-counter-cache":http://github.com/saimonmoore/dm-counter-cache/         | <0.10 | Allows to transparently maintain counts on a collection association for a resource.   |
+| "dm-is-counter_cacheable":http://github.com/postmodern/dm-is-counter_cacheable | ~> 1.0 | Adds counter-caching to models. |
 |"dm-is-taggable":http://github.com/maxime/dm-is-taggable/                  | unknown | Provides tagging support to DataMapper resources.   |
 |"dm-property-manager":http://github.com/coryodaniel/dm-property-manager/   | unknown | Manages properties between two models   |
 |"dm-slug":http://github.com/carpeliam/dm-slug/                             | <0.10 | Manages your slug so you don't have to.   |
@@ -73,6 +74,13 @@ table{border:1px solid black}.
 | "dm-is-friendly":http://github.com/RipTheJacker/dm-is-friendly | >= 0.9 | Self-referential friendship helper |
 | "dm-money":http://github.com/shanna/dm-money | >= 0.10.0 | "BigMoney":http://github.com/shanna/big_money backed properties. |
 |"dm-actionstamps":http://github.com/kematzy/dm-actionstamps/               | >=0.10.2  | Like dm-timestamps, but for tracking User, Client, ModelName create/update actions  |
+|"dm-is-predefined":http://github.com/postmodern/dm-is-predefined/ | ~> 1.0 | Adds pre-defined resources to Models |
+|"dm-is-read_only":http://github.com/postmodern/dm-is-read_only/ | ~> 1.0 | Makes Models absolutely read-only |
+|"dm-is-authenticatable":http://github.com/postmodern/dm-is-authenticatable/ | ~> 1.0 | Adds bcrypt encrypted passwords to Models |
+| "dm-is-checksumed":http://github.com/postmodern/dm-is-checksumed/ | ~> 1.0 | Adds a unique property which is the checksum of another property |
+| "dm-types-legacy":http://github.com/postmodern/dm-types-legacy/ | ~> 1.0 | A collection of legacy DataMapper Types |
+| "dm-chunked_query":http://github.com/postmodern/dm-chunked_query/ | ~> 1.0 | Allows performing chunked queries on DataMapper Models or Collections. |
+| "dm-visualizer":http://github.com/postmodern/dm-visualizer/ | ~> 1.0 | Visualizes the Models, Properties and Relationships defined in a DataMapper based Ruby project. |
 
 h2. Compatible libraries
 
