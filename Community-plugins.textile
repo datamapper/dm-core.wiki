@@ -2,8 +2,6 @@ h2. Sample applications using datamapper
 
 table{border:1px solid black}.
 |_. name |_. description |
-|"merb-skeleton":http://github.com/dkubb/merb-skeleton/                | A starter Merb app with common defaults      |
-|"datamapper-on-rails":http://github.com/dkubb/datamapper-on-rails/ | Sample app showing DataMapper working with Rails   |
 |"datamapper_on_rails3":http://github.com/snusnu/datamapper_on_rails3 | Sample app showing DataMapper working with Rails3 |
 
 h2. Plugins
@@ -42,15 +40,12 @@ table{border:1px solid black}.
 |"dm-is-taggable":http://github.com/maxime/dm-is-taggable/                  | unknown | Provides tagging support to DataMapper resources.   |
 |"dm-property-manager":http://github.com/coryodaniel/dm-property-manager/   | unknown | Manages properties between two models   |
 |"dm-slug":http://github.com/carpeliam/dm-slug/                             | <0.10 | Manages your slug so you don't have to.   |
-|"dm-mirror":http://github.com/postmodern/dm-mirror/                        | unknown | Mirror data between systems in real-time.   |
 |"dm-gitdb":http://github.com/sunfmin/dm-gitdb/                             | unknown | Add git feature to database   |
 |"dm-is-formattable":http://github.com/solnic/dm-is-formattable/            | unknown | Description missing  |
 |"dm-userstamp":http://github.com/rlivsey/dm-userstamp/                     | unknown | Automatic updating of created_by_id and updated_by_id attributes   |
 |"dm-is-revisioned":http://github.com/david/dm-is-revisioned/               | unknown | Versioning plugin which is a bit more flexible than dm-is-versioned   |
 |"dm-has-versions":http://github.com/genki/dm-has-versions/                 | unknown | Adds version control to DataMapper models.   |
 |"dm-sanitizer":http://github.com/pat/dm-sanitizer/                         | <0.10 | Automated/configurable user input sanitization.   |
-|"dm-should":http://github.com/yukiko/dm_should/                            | unknown | Provides validation and test-code generating and a little more.   |
-|"dm-composite":http://github.com/glasner/dm-composite/                     | unknown | Support for composite properties, ie aggregations (composed_of) in ActiveRecord   |
 |"dm-is-sluggable":http://github.com/jeremyboles/dm-is-sluggable/           | unknown | Plugin for referencing Resources by 'URL slugs'.   |
 |"dm-last":http://github.com/genki/dm-last/                                 | unknown | Offers a short-hand for Model.all.last as Model.last   |
 |"dm-mysql":http://github.com/neovintage/dm-mysql/                          | unknown | Extension for extra MySQL Options   |
@@ -72,9 +67,7 @@ table{border:1px solid black}.
 |"dm-is-select":http://github.com/kematzy/dm-is-select/                     | >=0.10.0  | DM plugin that makes getting the &lt;select&gt; options from a Model easier     |
 |"dm-is-self_referential":http://github.com/snusnu/dm-is-self_referential/  | >=0.10.0 | Allows declarative specification of self referential m:m relationships     |
 |"dm-trimmer":http://github.com/harukizaemon/dm-trimmer/  | >=0.10.0 | Removes leading and trailing blanks from property values. |
-|"dm-predefined":http://github.com/postmodern/dm-predefined/  | >=0.10.0 | A DataMapper plugin for adding predefined resources to Models. |
 | "dm-pagination":http://github.com/visionmedia/dm-pagination | >=0.10.0 |  Feature rich pagination and flexible html rendering plugin |
-| "dm-lock":http://github.com/visionmedia/dm-lock | >=0.10.0 | Locking utilities plugin, optimistic locking etc |
 | "dm-imap-adapter":http://github.com/myobie/dm-imap-adapter | >= 0.10.1 | IMAP |
 | "dm-json-search":http://github.com/myobie/dm-json-search | >= 0.10.1 | Search your models with a json serialization of a query. Great for complex search forms and saving searches in the db. |
 | "dm-is-friendly":http://github.com/RipTheJacker/dm-is-friendly | >= 0.9 | Self-referential friendship helper |
