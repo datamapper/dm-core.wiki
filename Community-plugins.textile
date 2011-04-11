@@ -29,7 +29,6 @@ table{border:1px solid black}.
 |"dm-pagination":http://github.com/genki/dm-pagination/                     | unknown | A pagination plugin for DataMapper.   |
 |"dm-is-reflective":http://github.com/godfat/dm-is-reflective/                          | >=0.10.0 | Helps you manipulate an existing database.   |
 |"dm-is-schemaless":http://github.com/BrianTheCoder/dm-is-schemaless/       | unknown | Schemaless data in a traditional rdbms. Inspired by friendfeed   |
-|"dm-machinist":http://github.com/snepo/dm-machinist/                       | unknown | Machinist for DataMapper   |
 |"dm-semantic":http://github.com/pius/dm-semantic/                          | unknown | Enable Semantic Web goodness for DataMapper models.   |
 |"openid_dm_store":http://github.com/meekish/openid_dm_store/               | unknown | Add a DataMapper store to ruby-openid   |
 |"dm-is-slugged":http://github.com/lholden/dm-is-slugged/                   | unknown | A simple DataMapper plugin to provide SEO friendly slugs.   |
