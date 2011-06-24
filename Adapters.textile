@@ -1,11 +1,18 @@
 h2. Builtin adapters
 
 None - install your adapter with:
-
-gem install dm-sqlite-adapter
+<pre><code>gem install dm-sqlite-adapter</code></pre>
 
 If you are planning on using DataMapper with a database, install a database driver from the DataObjects project.
-Others include dm-sqlite-adapter, dm-postgres-adapter, dm-mysql-adapter, dm-yaml-adapter, dm-in-memory-adapter, dm-ferret-adapter, dm-rest-adapter
+
+Others include:
+* dm-sqlite-adapter
+* dm-postgres-adapter
+* dm-mysql-adapter
+* dm-yaml-adapter
+* dm-in-memory-adapter
+* dm-ferret-adapter
+* dm-rest-adapter
 
 h2. Community provided adapters
 
