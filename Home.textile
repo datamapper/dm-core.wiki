@@ -5,5 +5,4 @@ If you'd like to contribute please see "the contributions page on DataMapper.org
 h3. Other useful links
 
 "Continuous Integration":http://ci.datamapper.org/
-"Bug Tracking in Lighthouse":http://datamapper.lighthouseapp.com/projects/20609-datamapper/overview
 "Google Group":http://groups.google.com/group/datamapper/
