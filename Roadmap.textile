@@ -9,3 +9,5 @@ h2. High Level Design
 The high level design of DataMapper 2 should match the following:
 
 !https://twitpic.com/show/large/6erg5f.png!:http://twitpic.com/6erg5f
+
+The first pass has been done on the green section, and we have the "Relation":https://github.com/dkubb/veritas and "Optimizer":https://github.com/dkubb/veritas-optimizer layers, as well as an "RDBMS Adapter":https://github.com/dkubb/veritas-do-adapter layer for "PostgreSQL":http://www.postgresql.org/ is ready for testing. "Virtus":https://github.com/solnic/virtus handles the Model and Introspection layers.
