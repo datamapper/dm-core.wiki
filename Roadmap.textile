@@ -3,3 +3,9 @@ h2. WIP
 This page is currently a work-in-progress. The foundational work for DataMapper is happening in the veritas namespace, while DataMapper 2 will consist of a Mapper and glue code to pull in veritas, data_objects and other gems depending on the datastore.
 
 This page will be updated once the DM core team has decided on the initial priorities for the outsanding tasks.
+
+h2. High Level Design
+
+The high level design of DataMapper 2 should match the following:
+
+!http://twitpic.com/show/full/157z1u.png!:http://twitpic.com/157z1u
