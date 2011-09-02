@@ -8,4 +8,4 @@ h2. High Level Design
 
 The high level design of DataMapper 2 should match the following:
 
-!https://twitpic.com/show/full/157z1u.png!:http://twitpic.com/157z1u
+!https://twitpic.com/show/thumb/157z1u.png!:http://twitpic.com/157z1u
