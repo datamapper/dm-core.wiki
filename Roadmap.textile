@@ -24,7 +24,7 @@ The Migration layer will take the constraints and be responsible for setting up 
 
 h2. Priorities
 
-Currently the priorities for the components is:
+Currently, the priorities for each components is:
 
 # Migration
 # Validation
