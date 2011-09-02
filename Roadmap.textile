@@ -4,7 +4,7 @@ This page is currently a work-in-progress. The foundational work for DataMapper 
 
 This page will be updated as the DM core team discusses the priorities and outstanding tasks.
 
-h2. High Level Design
+h2. Overview
 
 The high level design of DataMapper 2 should match the following:
 
@@ -18,6 +18,17 @@ The Mapper layer really is the core part of DataMapper 2. It's what sits in betw
 
 The Validation layer will be inferred from either the Relation or Model layer. Ideally each validation will be represented by a predicate inside the system. An instance will only be considered valid if the conjunction of all the predicates returns true.
 
-The Constraint layer will be inferred from the validation layer. It will take each predicate and, if possible, define schema constraints *or* CHECK constraints that ensure the underlying data matches the constraints defined in the system.
+The Constraint layer will be inferred from the validation layer. It will take each predicate and, if possible, define schema constraints *or* CHECK constraints that ensure the underlying data matches the constraints defined in the system. It will be responsible for ensuring foreign key constraints are declared too.
 
 The Migration layer will take the constraints and be responsible for setting up the schema to match the relations that need to be stored in the datastore. It will be responsible for creating *and* updating the schema to match expectations. A DSL will be written to allow manual migrations to be defined for complex cases, while auto-migration and auto-upgrading support will be added using the same subsystem.
+
+h2 Priorities
+
+Currently the priorities for the components is:
+
+1. Migration
+2. Validation
+3. Constraint
+4. Mapper
+
+It's assumed that after the first pass is performed on the above items, we'll need to make a second pass to fill in the gaps we can't see now both in between the components and missing pieces of "completed" layers. For example, it's quite likely that once a rudimentary ORM is built on top using the Mapper we'll find out that certain concepts in Veritas will need to be changed or added. It's also quite possible we may have to do a few more passes on the optimizer in order to generate optimal SQL for certain use cases. Obviously work in these areas will be always be ongoing, but we want to ensure DM2 is at least as good as DM1 in the places where they overlap.
