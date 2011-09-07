@@ -10,7 +10,7 @@ The "DataMapper irc channel logs":http://irclogger.com/datamapper can be found o
 
 h3. Q) "Can you use dm-migrations together with `DataMapper.auto_migrate!` or `DataMapper.auto_upgrade!`?":#migrations_with_auto_migrate
 
-A) Yes! "you can.":http://irclogger.com/datamapper/2010-04-30#1272668299
+A) Yes! "you can.":http://irclogger.com/.datamapper/2010-04-30#1272668299
 
 ----
 
