@@ -7,7 +7,7 @@ h2. Setting up a Connection
 bc. DataMapper.setup(:default, "adapter://user:password@hostname/dbname")
 
 supported adapters: mysql, sqlite3, postgres, sqlite3::memory:
-additional adapters are in dm-more, (couchdb, rest, imap, file, saleforce...)
+additional adapters are in dm-more, (couchdb, rest, imap, file, salesforce...)
 
 *Creating a Model (with properties)*
 
