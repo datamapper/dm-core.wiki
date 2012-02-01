@@ -36,6 +36,7 @@ table{border:1px solid black}.
 |"dm-rdf-adapter":http://github.com/bendiken/dm-rdf/                              | >=0.10.0 | DataMapper adapter for RDF storage systems. |
 |"dm-redis-adapter":http://github.com/whoahbot/dm-redis-adapter/                  | unknown  | A DataMapper adapter for redis |
 |"dm-riak-adapter":http://github.com/mikeric/dm-riak-adapter/                     | unknown  | DataMapper adapter for Riak |
+|"dm-rinda-adapter":http://github.com/sfeu/dm-rinda-adapter/                     | >=0.10.2  | DataMapper adapter for the rinda tuplespace |
 |"dm-s3-adapter":http://github.com/paul/dm-s3-adapter/                            | unknown  | An adapter for using Amazon's S3 with DataMapper |
 |"dm-salesforce":http://github.com/halorgium/dm-salesforce/                       | unknown  | SalesForce Adapter |
 |"dm-adapter-simpledb":http://github.com/jeremyboles/dm-adapter-simpledb/         | unknown  | A DataMapper adapter for SimpleDB |
