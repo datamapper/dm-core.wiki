@@ -20,6 +20,7 @@ table{border:1px solid black}.
 |"dm-is-rateable":http://github.com/snusnu/dm-is-rateable                   | >=0.9 | rate any DataMapper::Resource by remixing a Rating module |
 |"dm-is-taggable":http://github.com/snusnu/dm-is-taggable                   | >=0.9 | provides tagging support to DataMapper resources. |
 |"dm-paperclip":http://github.com/krobertson/dm-paperclip/                  | >=0.9 | DataMapper port of the Paperclip plugin by Thoughtbot  |
+|"dm-paperclip":http://github.com/johnny/dm-paperclip/                  | >=1.2.0 | DataMapper port of the Paperclip plugin by Thoughtbot, updated to work with the newest DataMapper release  |
 |"dm-polymorphic":http://github.com/hassox/dm-polymorphic/                  | >=0.10.1 | An initial repo for polymorphism in datamapper   |
 |"dm-is-paginated":http://github.com/lholden/dm-is-paginated/               | unknown | Simple pagination plugin for DataMapper.   |
 |"dm-is-slug":http://github.com/aq1018/dm-is-slug/                          | unknown | Makes permalinks easy for datamapper objects   |
