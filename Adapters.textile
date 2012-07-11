@@ -32,6 +32,7 @@ table{border:1px solid black}.
 |"dm-mongo-adapter":http://github.com/solnic/dm-mongo-adapter/                    | >=0.10.0 | DataMapper MongoDB Adapter |
 |"dm-ldap-adapter":http://github.com/mkristian/dm-ldap-adapter/                   | 0.9      | ldap-adapter for datamapper |
 |"dm-ldap-adapter":http://github.com/irjudson/dm-ldap-adapter/                    | unknown  | New style LDAP Adapter for Datamapper |
+|"dm-openedge-adapter":http://github.com/abevoelker/dm-openedge-adapter/          | >=0.10.2 | DataMapper adapter for Progress OpenEdge databases. Requires JRuby due to JDBC driver dependency. |
 |"dm-persevere-adapter":http://github.com/yogo/dm-persevere-adapter/              | >=0.10.0 | Datamapper adapter for persevere datastore. |
 |"dm-rdf-adapter":http://github.com/bendiken/dm-rdf/                              | >=0.10.0 | DataMapper adapter for RDF storage systems. |
 |"dm-redis-adapter":http://github.com/whoahbot/dm-redis-adapter/                  | unknown  | A DataMapper adapter for redis |
