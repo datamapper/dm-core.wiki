@@ -89,3 +89,4 @@ h2. Compatible libraries
 
 |_. name |_. compatible versions |_. description |
 |"will_paginate":http://github.com/mislav/will_paginate/tree/agnostic | >=3.0.pre | Adaptive pagination plugin for web frameworks and other applications |
+|"stringex":https://github.com/rsl/stringex | >=2.0 | ActsAsUrl [permalink solution with better character translation] |
