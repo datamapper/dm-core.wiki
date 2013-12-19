@@ -46,3 +46,4 @@ table{border:1px solid black}.
 |"dm-tokyo-cabinet-adapter":http://github.com/deepfryed/dm-tokyo-cabinet-adapter/ | unknown  | DataMapper Tokyo Cabinet TDB (table store) Adapter. |
 |"dm-tokyo-tyrant-adapter":http://github.com/paul/dm-tokyotyrant-adapter/         | >=0.10.0 | An adapter for the TokyoTyrant network interface on the TokyoCabinet database engine |
 |"dm-waztables-adapter":http://github.com/jpgarcia/dm-waztables-adapter/          | >=0.10.0 | Windows Azure Tables Adapter |
+|"dm-sqlserver-adapter":https://github.com/datamapper/dm-sqlserver-adapter/       |          | An adapter for Microsoft SQL Server |
