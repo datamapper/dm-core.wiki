@@ -6,6 +6,3 @@ h3. Other useful links
 
 "Continuous Integration":http://ci.datamapper.org/
 "Google Group":http://groups.google.com/group/datamapper/
-
-h3. using datamapper api
-"3d wall panels":http://www.affordablehomeinnovations.com/3d-wall-panels/
